@@ -1,0 +1,33 @@
+{
+  "full_lr": 1e-05,
+  "lora_lr": 0.0002,
+  "margin_pp": 3.125,
+  "pilot_gap_pp": 3.125,
+  "pilot_scores": {
+    "full_lr1e-5": {
+      "emotion": 84.89583333333334,
+      "arc": 70.0,
+      "gsm": 50.0
+    },
+    "full_lr5e-5": {
+      "emotion": 76.04166666666666,
+      "arc": 24.0,
+      "gsm": 0.0
+    },
+    "lora_lr5e-5": {
+      "emotion": 76.5625,
+      "arc": 71.0,
+      "gsm": 59.375
+    },
+    "lora_lr2e-4": {
+      "emotion": 83.33333333333334,
+      "arc": 69.0,
+      "gsm": 53.125
+    }
+  },
+  "selected": {
+    "full": "full_lr1e-5",
+    "lora": "lora_lr2e-4"
+  },
+  "registered_epoch": 1792367010.6451445
+}

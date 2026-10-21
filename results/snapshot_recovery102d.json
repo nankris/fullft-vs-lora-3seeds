@@ -1,0 +1,5 @@
+{
+  "epoch": 1792437939.5058985,
+  "pid": 17794,
+  "reason": "GNU tar status 1 on concurrently updated result directory killed original monitor; accept warning status and retry on errors; worker unchanged"
+}

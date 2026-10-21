@@ -1,0 +1,804 @@
+2026-10-19T18:57:11Z
+Current balance: 109.76 compute units
+Usage rate: 1.54/hr
+Active assignments: 1
+
+Allocation CU estimate 0.1293
+name, memory.used [MiB], utilization.gpu [%]
+NVIDIA L4, 18620 MiB, 90 %
+9814 python3 -u /content/exp102c/worker.py --phase confirm
+10490 /bin/sh -c pgrep -af 'worker.py'
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]
+Fetching 2 files:  50%|█████     | 1/2 [00:10<00:10, 10.90s/it]
+Fetching 2 files: 100%|██████████| 2/2 [00:10<00:00,  5.45s/it]
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.15it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  2.27it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.98it/s]
+2026-10-19T18:56:43Z TRAIN full_s33 step=16/128 loss=0.88595 seconds=29.2
+DONE ['confirm_full_s22_DONE.json', 'confirm_full_s11_DONE.json', 'confirm_lora_s11_DONE.json', 'confirm_lora_s22_DONE.json', 'confirm_base_DONE.json']
+
+[colab] Downloaded '/content/exp102c/snapshot102d.tar.gz' to '/workspace/work/tig/102d-fullft-vs-lora-3seeds/results/snapshot102d.tar.gz'
+
+
+2026-10-19T18:58:52Z
+Current balance: 109.76 compute units
+Usage rate: 3.08/hr
+Active assignments: 2
+
+Allocation CU estimate 0.1516
+Traceback (most recent call last):
+  File "/workspace/work/tig/102d-fullft-vs-lora-3seeds/scripts/manage_102d.py", line 14, in <module>
+    print(call(['colab','exec','-s',SESSION,'--timeout','25','-f',str(R/'scripts/poll_102d.py')],55))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/work/tig/102d-fullft-vs-lora-3seeds/scripts/manage_102d.py", line 5, in call
+    p=subprocess.run(args,capture_output=True,text=True,timeout=timeout)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/subprocess.py", line 1209, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/subprocess.py", line 2116, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+  File "/usr/local/lib/python3.12/subprocess.py", line 1253, in _check_timeout
+    raise TimeoutExpired(
+subprocess.TimeoutExpired: Command '['colab', 'exec', '-s', 'b10-102d', '--timeout', '25', '-f', '/workspace/work/tig/102d-fullft-vs-lora-3seeds/scripts/poll_102d.py']' timed out after 55 seconds
+
+2026-10-19T18:59:55Z
+Current balance: 109.76 compute units
+Usage rate: 3.08/hr
+Active assignments: 2
+
+Allocation CU estimate 0.195
+name, memory.used [MiB], utilization.gpu [%]
+NVIDIA L4, 18640 MiB, 100 %
+9814 python3 -u /content/exp102c/worker.py --phase confirm
+11149 /bin/sh -c pgrep -af 'worker.py'
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.15it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  2.27it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.98it/s]
+2026-10-19T18:56:43Z TRAIN full_s33 step=16/128 loss=0.88595 seconds=29.2
+2026-10-19T18:57:11Z TRAIN full_s33 step=32/128 loss=0.40043 seconds=57.4
+2026-10-19T18:58:07Z TRAIN full_s33 step=48/128 loss=0.36402 seconds=112.9
+2026-10-19T18:58:35Z TRAIN full_s33 step=64/128 loss=0.11517 seconds=140.9
+2026-10-19T18:59:33Z TRAIN full_s33 step=80/128 loss=0.34168 seconds=198.8
+DONE ['confirm_full_s22_DONE.json', 'confirm_full_s11_DONE.json', 'confirm_lora_s11_DONE.json', 'confirm_lora_s22_DONE.json', 'confirm_base_DONE.json']
+
+[colab] Downloaded '/content/exp102c/snapshot102d.tar.gz' to '/workspace/work/tig/102d-fullft-vs-lora-3seeds/results/snapshot102d.tar.gz'
+
+
+2026-10-19T19:00:47Z
+Current balance: 109.56 compute units
+Usage rate: 3.08/hr
+Active assignments: 2
+
+Allocation CU estimate 0.2219
+name, memory.used [MiB], utilization.gpu [%]
+NVIDIA L4, 18642 MiB, 89 %
+9814 python3 -u /content/exp102c/worker.py --phase confirm
+11418 /bin/sh -c pgrep -af 'worker.py'
+Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.15it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  2.27it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.98it/s]
+2026-10-19T18:56:43Z TRAIN full_s33 step=16/128 loss=0.88595 seconds=29.2
+2026-10-19T18:57:11Z TRAIN full_s33 step=32/128 loss=0.40043 seconds=57.4
+2026-10-19T18:58:07Z TRAIN full_s33 step=48/128 loss=0.36402 seconds=112.9
+2026-10-19T18:58:35Z TRAIN full_s33 step=64/128 loss=0.11517 seconds=140.9
+2026-10-19T18:59:33Z TRAIN full_s33 step=80/128 loss=0.34168 seconds=198.8
+2026-10-19T19:00:01Z TRAIN full_s33 step=96/128 loss=0.37896 seconds=227.0
+DONE ['confirm_full_s22_DONE.json', 'confirm_full_s11_DONE.json', 'confirm_lora_s11_DONE.json', 'confirm_lora_s22_DONE.json', 'confirm_base_DONE.json']
+
+[colab] Downloaded '/content/exp102c/snapshot102d.tar.gz' to '/workspace/work/tig/102d-fullft-vs-lora-3seeds/results/snapshot102d.tar.gz'
+
+
+2026-10-19T19:02:02Z
+Current balance: 109.56 compute units
+Usage rate: 3.08/hr
+Active assignments: 2
+
+Allocation CU estimate 0.2443
+Kernel heartbeat failed; collecting independent snapshot: TimeoutExpired
+[colab] Downloaded '/content/exp102c/snapshot102d.tar.gz' to '/workspace/work/tig/102d-fullft-vs-lora-3seeds/results/snapshot102d.tar.gz'
+
+
+2026-10-19T19:02:55Z
+Current balance: 109.56 compute units
+Usage rate: 3.08/hr
+Active assignments: 2
+
+Allocation CU estimate 0.2763
+name, memory.used [MiB], utilization.gpu [%]
+NVIDIA L4, 13498 MiB, 100 %
+9814 python3 -u /content/exp102c/worker.py --phase confirm
+11973 /bin/sh -c pgrep -af 'worker.py'
+2026-10-19T19:02:07Z EVAL full_s33 arc 224/400 seconds=3.3
+2026-10-19T19:02:08Z EVAL full_s33 arc 256/400 seconds=3.7
+2026-10-19T19:02:08Z EVAL full_s33 arc 288/400 seconds=4.2
+2026-10-19T19:02:09Z EVAL full_s33 arc 320/400 seconds=4.5
+2026-10-19T19:02:09Z EVAL full_s33 arc 352/400 seconds=5.3
+2026-10-19T19:02:10Z EVAL full_s33 arc 384/400 seconds=5.7
+2026-10-19T19:02:10Z EVAL full_s33 arc 400/400 seconds=6.0
+2026-10-19T19:02:10Z SCORE full_s33 arc n=400 acc=0.830000
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+DONE ['confirm_full_s22_DONE.json', 'confirm_full_s11_DONE.json', 'confirm_lora_s11_DONE.json', 'confirm_lora_s22_DONE.json', 'confirm_base_DONE.json']
+
+[colab] Downloaded '/content/exp102c/snapshot102d.tar.gz' to '/workspace/work/tig/102d-fullft-vs-lora-3seeds/results/snapshot102d.tar.gz'
+
+
+2026-10-19T19:03:48Z
+Current balance: 109.56 compute units
+Usage rate: 3.08/hr
+Active assignments: 2
+
+Allocation CU estimate 0.299
+name, memory.used [MiB], utilization.gpu [%]
+NVIDIA L4, 13498 MiB, 95 %
+9814 python3 -u /content/exp102c/worker.py --phase confirm
+12206 /bin/sh -c pgrep -af 'worker.py'
+2026-10-19T19:02:08Z EVAL full_s33 arc 288/400 seconds=4.2
+2026-10-19T19:02:09Z EVAL full_s33 arc 320/400 seconds=4.5
+2026-10-19T19:02:09Z EVAL full_s33 arc 352/400 seconds=5.3
+2026-10-19T19:02:10Z EVAL full_s33 arc 384/400 seconds=5.7
+2026-10-19T19:02:10Z EVAL full_s33 arc 400/400 seconds=6.0
+2026-10-19T19:02:10Z SCORE full_s33 arc n=400 acc=0.830000
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+2026-10-19T19:02:58Z EVAL full_s33 gsm 24/500 seconds=48.1
+2026-10-19T19:03:26Z EVAL full_s33 gsm 48/500 seconds=75.9
+DONE ['confirm_full_s22_DONE.json', 'confirm_full_s11_DONE.json', 'confirm_lora_s11_DONE.json', 'confirm_lora_s22_DONE.json', 'confirm_base_DONE.json']
+
+[colab] Downloaded '/content/exp102c/snapshot102d.tar.gz' to '/workspace/work/tig/102d-fullft-vs-lora-3seeds/results/snapshot102d.tar.gz'
+
+
+2026-10-19T19:04:40Z
+Current balance: 109.56 compute units
+Usage rate: 3.08/hr
+Active assignments: 2
+
+Allocation CU estimate 0.3214
+name, memory.used [MiB], utilization.gpu [%]
+NVIDIA L4, 13498 MiB, 100 %
+9814 python3 -u /content/exp102c/worker.py --phase confirm
+12435 /bin/sh -c pgrep -af 'worker.py'
+2026-10-19T19:02:09Z EVAL full_s33 arc 320/400 seconds=4.5
+2026-10-19T19:02:09Z EVAL full_s33 arc 352/400 seconds=5.3
+2026-10-19T19:02:10Z EVAL full_s33 arc 384/400 seconds=5.7
+2026-10-19T19:02:10Z EVAL full_s33 arc 400/400 seconds=6.0
+2026-10-19T19:02:10Z SCORE full_s33 arc n=400 acc=0.830000
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+2026-10-19T19:02:58Z EVAL full_s33 gsm 24/500 seconds=48.1
+2026-10-19T19:03:26Z EVAL full_s33 gsm 48/500 seconds=75.9
+2026-10-19T19:04:05Z EVAL full_s33 gsm 72/500 seconds=115.2
+DONE ['confirm_full_s22_DONE.json', 'confirm_full_s11_DONE.json', 'confirm_lora_s11_DONE.json', 'confirm_lora_s22_DONE.json', 'confirm_base_DONE.json']
+
+[colab] Downloaded '/content/exp102c/snapshot102d.tar.gz' to '/workspace/work/tig/102d-fullft-vs-lora-3seeds/results/snapshot102d.tar.gz'
+
+
+2026-10-19T19:05:54Z
+Current balance: 109.30 compute units
+Usage rate: 3.08/hr
+Active assignments: 2
+
+Allocation CU estimate 0.3436
+Kernel heartbeat failed; collecting independent snapshot: TimeoutExpired
+[colab] Downloaded '/content/exp102c/snapshot102d.tar.gz' to '/workspace/work/tig/102d-fullft-vs-lora-3seeds/results/snapshot102d.tar.gz'
+
+
+2026-10-19T19:06:46Z
+Current balance: 109.30 compute units
+Usage rate: 3.08/hr
+Active assignments: 2
+
+Allocation CU estimate 0.3753
+name, memory.used [MiB], utilization.gpu [%]
+NVIDIA L4, 13498 MiB, 95 %
+9814 python3 -u /content/exp102c/worker.py --phase confirm
+12978 /bin/sh -c pgrep -af 'worker.py'
+2026-10-19T19:02:10Z EVAL full_s33 arc 400/400 seconds=6.0
+2026-10-19T19:02:10Z SCORE full_s33 arc n=400 acc=0.830000
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+2026-10-19T19:02:58Z EVAL full_s33 gsm 24/500 seconds=48.1
+2026-10-19T19:03:26Z EVAL full_s33 gsm 48/500 seconds=75.9
+2026-10-19T19:04:05Z EVAL full_s33 gsm 72/500 seconds=115.2
+2026-10-19T19:04:45Z EVAL full_s33 gsm 96/500 seconds=154.8
+2026-10-19T19:05:35Z EVAL full_s33 gsm 120/500 seconds=205.2
+2026-10-19T19:06:20Z EVAL full_s33 gsm 144/500 seconds=249.6
+DONE ['confirm_full_s22_DONE.json', 'confirm_full_s11_DONE.json', 'confirm_lora_s11_DONE.json', 'confirm_lora_s22_DONE.json', 'confirm_base_DONE.json']
+
+[colab] Downloaded '/content/exp102c/snapshot102d.tar.gz' to '/workspace/work/tig/102d-fullft-vs-lora-3seeds/results/snapshot102d.tar.gz'
+
+
+2026-10-19T19:23:55Z
+Current balance: 108.54 compute units
+Usage rate: 3.08/hr
+Active assignments: 2
+
+Allocation CU estimate 0.811
+name, memory.used [MiB], utilization.gpu [%]
+NVIDIA L4, 11118 MiB, 94 %
+9814 python3 -u /content/exp102c/worker.py --phase confirm
+17311 /bin/sh -c pgrep -af 'worker.py'
+2026-10-19T19:21:49Z EVAL lora_s33 arc 256/400 seconds=5.0
+2026-10-19T19:21:49Z EVAL lora_s33 arc 288/400 seconds=5.5
+2026-10-19T19:21:50Z EVAL lora_s33 arc 320/400 seconds=6.0
+2026-10-19T19:21:51Z EVAL lora_s33 arc 352/400 seconds=7.1
+2026-10-19T19:21:52Z EVAL lora_s33 arc 384/400 seconds=7.6
+2026-10-19T19:21:52Z EVAL lora_s33 arc 400/400 seconds=7.9
+2026-10-19T19:21:52Z SCORE lora_s33 arc n=400 acc=0.835000
+2026-10-19T19:22:42Z EVAL lora_s33 gsm 24/500 seconds=50.2
+2026-10-19T19:23:31Z EVAL lora_s33 gsm 48/500 seconds=98.7
+DONE ['confirm_full_s22_DONE.json', 'confirm_full_s11_DONE.json', 'confirm_full_s33_DONE.json', 'confirm_lora_s11_DONE.json', 'confirm_lora_s22_DONE.json', 'confirm_base_DONE.json']
+
+[colab] Downloaded '/content/exp102c/snapshot102d.tar.gz' to '/workspace/work/tig/102d-fullft-vs-lora-3seeds/results/snapshot102d.tar.gz'
+
+
+2026-10-19T19:25:10Z
+Current balance: 108.54 compute units
+Usage rate: 3.08/hr
+Active assignments: 2
+
+Allocation CU estimate 0.8381
+Kernel heartbeat failed; collecting independent snapshot: TimeoutExpired
+[colab] Downloaded '/content/exp102c/snapshot102d.tar.gz' to '/workspace/work/tig/102d-fullft-vs-lora-3seeds/results/snapshot102d.tar.gz'
+
+
+2026-10-19T19:26:15Z
+Current balance: 108.28 compute units
+Usage rate: 3.08/hr
+Active assignments: 2
+
+Allocation CU estimate 0.8705
+name, memory.used [MiB], utilization.gpu [%]
+NVIDIA L4, 11138 MiB, 95 %
+9814 python3 -u /content/exp102c/worker.py --phase confirm
+17905 /bin/sh -c pgrep -af 'worker.py'
+2026-10-19T19:21:50Z EVAL lora_s33 arc 320/400 seconds=6.0
+2026-10-19T19:21:51Z EVAL lora_s33 arc 352/400 seconds=7.1
+2026-10-19T19:21:52Z EVAL lora_s33 arc 384/400 seconds=7.6
+2026-10-19T19:21:52Z EVAL lora_s33 arc 400/400 seconds=7.9
+2026-10-19T19:21:52Z SCORE lora_s33 arc n=400 acc=0.835000
+2026-10-19T19:22:42Z EVAL lora_s33 gsm 24/500 seconds=50.2
+2026-10-19T19:23:31Z EVAL lora_s33 gsm 48/500 seconds=98.7
+2026-10-19T19:24:22Z EVAL lora_s33 gsm 72/500 seconds=149.9
+2026-10-19T19:25:11Z EVAL lora_s33 gsm 96/500 seconds=199.0
+DONE ['confirm_full_s22_DONE.json', 'confirm_full_s11_DONE.json', 'confirm_full_s33_DONE.json', 'confirm_lora_s11_DONE.json', 'confirm_lora_s22_DONE.json', 'confirm_base_DONE.json']
+
+[colab] Downloaded '/content/exp102c/snapshot102d.tar.gz' to '/workspace/work/tig/102d-fullft-vs-lora-3seeds/results/snapshot102d.tar.gz'
+
+
+2026-10-19T21:25:44Z
+Current balance: 106.71 compute units
+Usage rate: 1.54/hr
+Active assignments: 1
+
+Allocation CU estimate 1.6339
+name, memory.used [MiB], utilization.gpu [%]
+NVIDIA L4, 0 MiB, 0 %
+4256 bash -c set -e; python -m pip install -q 'transformers==4.57.1' 'peft==0.17.1' 'datasets==4.2.0' accelerate; python -m pip uninstall -y librosa torchvision torchaudio >/dev/null 2>&1 || true; python -u /content/exp102c/record_env102d.py; python -u /content/exp102c/worker.py --phase confirm
+4325 /bin/sh -c pgrep -af 'worker.py'
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 44.0/44.0 kB 5.0 MB/s eta 0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.0/12.0 MB 139.1 MB/s eta 0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 504.9/504.9 kB 48.2 MB/s eta 0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 506.3/506.3 kB 46.9 MB/s eta 0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 119.7/119.7 kB 14.9 MB/s eta 0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 199.3/199.3 kB 25.3 MB/s eta 0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 566.4/566.4 kB 52.2 MB/s eta 0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 146.7/146.7 kB 16.9 MB/s eta 0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.3/3.3 MB 122.5 MB/s eta 0:00:00
+DONE ['confirm_full_s22_DONE.json', 'confirm_full_s11_DONE.json', 'confirm_full_s33_DONE.json', 'confirm_lora_s11_DONE.json', 'confirm_lora_s22_DONE.json', 'confirm_base_DONE.json']
+
+[colab] Downloaded '/content/exp102c/snapshot102d.tar.gz' to '/workspace/work/tig/102d-fullft-vs-lora-3seeds/results/snapshot102d.tar.gz'
+
+
+2026-10-19T21:26:45Z
+Current balance: 106.71 compute units
+Usage rate: 1.54/hr
+Active assignments: 1
+
+Allocation CU estimate 1.6565
+name, memory.used [MiB], utilization.gpu [%]
+NVIDIA L4, 8140 MiB, 34 %
+4256 python3 -u /content/exp102c/worker.py --phase confirm
+4729 /bin/sh -c pgrep -af 'worker.py'
+
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]
+Fetching 2 files:  50%|█████     | 1/2 [00:11<00:11, 11.46s/it]
+Fetching 2 files: 100%|██████████| 2/2 [00:11<00:00,  5.73s/it]
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.12it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  2.21it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.93it/s]
+DONE ['confirm_full_s22_DONE.json', 'confirm_full_s11_DONE.json', 'confirm_full_s33_DONE.json', 'confirm_lora_s11_DONE.json', 'confirm_lora_s22_DONE.json', 'confirm_base_DONE.json']
+
+[colab] Downloaded '/content/exp102c/snapshot102d.tar.gz' to '/workspace/work/tig/102d-fullft-vs-lora-3seeds/results/snapshot102d.tar.gz'
+
+
+2026-10-19T21:27:38Z
+Current balance: 106.71 compute units
+Usage rate: 3.08/hr
+Active assignments: 2
+
+Allocation CU estimate 1.6822
+name, memory.used [MiB], utilization.gpu [%]
+NVIDIA L4, 8204 MiB, 45 %
+4256 python3 -u /content/exp102c/worker.py --phase confirm
+4967 /bin/sh -c pgrep -af 'worker.py'
+Fetching 2 files:  50%|█████     | 1/2 [00:11<00:11, 11.46s/it]
+Fetching 2 files: 100%|██████████| 2/2 [00:11<00:00,  5.73s/it]
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.12it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  2.21it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.93it/s]
+2026-10-19T21:27:01Z TRAIN lora_s33 step=16/128 loss=0.84733 seconds=26.1
+2026-10-19T21:27:26Z TRAIN lora_s33 step=32/128 loss=0.34434 seconds=50.5
+DONE ['confirm_full_s22_DONE.json', 'confirm_full_s11_DONE.json', 'confirm_full_s33_DONE.json', 'confirm_lora_s11_DONE.json', 'confirm_lora_s22_DONE.json', 'confirm_base_DONE.json']
+
+[colab] Downloaded '/content/exp102c/snapshot102d.tar.gz' to '/workspace/work/tig/102d-fullft-vs-lora-3seeds/results/snapshot102d.tar.gz'
+
+
+2026-10-19T21:28:30Z
+Current balance: 106.71 compute units
+Usage rate: 3.08/hr
+Active assignments: 2
+
+Allocation CU estimate 1.7048
+name, memory.used [MiB], utilization.gpu [%]
+NVIDIA L4, 8204 MiB, 61 %
+4256 python3 -u /content/exp102c/worker.py --phase confirm
+5193 /bin/sh -c pgrep -af 'worker.py'
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.12it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  2.21it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.93it/s]
+2026-10-19T21:27:01Z TRAIN lora_s33 step=16/128 loss=0.84733 seconds=26.1
+2026-10-19T21:27:26Z TRAIN lora_s33 step=32/128 loss=0.34434 seconds=50.5
+2026-10-19T21:27:50Z TRAIN lora_s33 step=48/128 loss=0.55662 seconds=75.0
+2026-10-19T21:28:15Z TRAIN lora_s33 step=64/128 loss=0.20692 seconds=99.4
+DONE ['confirm_full_s22_DONE.json', 'confirm_full_s11_DONE.json', 'confirm_full_s33_DONE.json', 'confirm_lora_s11_DONE.json', 'confirm_lora_s22_DONE.json', 'confirm_base_DONE.json']
+
+[colab] Downloaded '/content/exp102c/snapshot102d.tar.gz' to '/workspace/work/tig/102d-fullft-vs-lora-3seeds/results/snapshot102d.tar.gz'
+
+
+2026-10-19T21:29:34Z
+Current balance: 106.71 compute units
+Usage rate: 3.08/hr
+Active assignments: 2
+
+Allocation CU estimate 1.7278
+name, memory.used [MiB], utilization.gpu [%]
+NVIDIA L4, 8204 MiB, 39 %
+4256 python3 -u /content/exp102c/worker.py --phase confirm
+5430 /bin/sh -c pgrep -af 'worker.py'
+Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.12it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  2.21it/s]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.93it/s]
+2026-10-19T21:27:01Z TRAIN lora_s33 step=16/128 loss=0.84733 seconds=26.1
+2026-10-19T21:27:26Z TRAIN lora_s33 step=32/128 loss=0.34434 seconds=50.5
+2026-10-19T21:27:50Z TRAIN lora_s33 step=48/128 loss=0.55662 seconds=75.0
+2026-10-19T21:28:15Z TRAIN lora_s33 step=64/128 loss=0.20692 seconds=99.4
+2026-10-19T21:28:39Z TRAIN lora_s33 step=80/128 loss=0.40341 seconds=123.9
+2026-10-19T21:29:03Z TRAIN lora_s33 step=96/128 loss=0.40177 seconds=148.2
+DONE ['confirm_full_s22_DONE.json', 'confirm_full_s11_DONE.json', 'confirm_full_s33_DONE.json', 'confirm_lora_s11_DONE.json', 'confirm_lora_s22_DONE.json', 'confirm_base_DONE.json']
+
+[colab] Downloaded '/content/exp102c/snapshot102d.tar.gz' to '/workspace/work/tig/102d-fullft-vs-lora-3seeds/results/snapshot102d.tar.gz'
+
+
+2026-10-19T21:30:26Z
+Current balance: 106.52 compute units
+Usage rate: 3.08/hr
+Active assignments: 2
+
+Allocation CU estimate 1.7546
+name, memory.used [MiB], utilization.gpu [%]
+NVIDIA L4, 9318 MiB, 95 %
+4256 python3 -u /content/exp102c/worker.py --phase confirm
+5718 /bin/sh -c pgrep -af 'worker.py'
+2026-10-19T21:30:06Z EVAL lora_s33 arc 224/400 seconds=4.4
+2026-10-19T21:30:07Z EVAL lora_s33 arc 256/400 seconds=4.9
+2026-10-19T21:30:08Z EVAL lora_s33 arc 288/400 seconds=5.5
+2026-10-19T21:30:08Z EVAL lora_s33 arc 320/400 seconds=5.9
+2026-10-19T21:30:09Z EVAL lora_s33 arc 352/400 seconds=7.0
+2026-10-19T21:30:10Z EVAL lora_s33 arc 384/400 seconds=7.6
+2026-10-19T21:30:10Z EVAL lora_s33 arc 400/400 seconds=7.8
+2026-10-19T21:30:10Z SCORE lora_s33 arc n=400 acc=0.835000
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+DONE ['confirm_full_s22_DONE.json', 'confirm_full_s11_DONE.json', 'confirm_full_s33_DONE.json', 'confirm_lora_s11_DONE.json', 'confirm_lora_s22_DONE.json', 'confirm_base_DONE.json']
+
+[colab] Downloaded '/content/exp102c/snapshot102d.tar.gz' to '/workspace/work/tig/102d-fullft-vs-lora-3seeds/results/snapshot102d.tar.gz'
+
+
+2026-10-19T21:31:40Z
+Current balance: 106.52 compute units
+Usage rate: 3.08/hr
+Active assignments: 2
+
+Allocation CU estimate 1.777
+Kernel heartbeat failed; collecting independent snapshot: TimeoutExpired
+[colab] Downloaded '/content/exp102c/snapshot102d.tar.gz' to '/workspace/work/tig/102d-fullft-vs-lora-3seeds/results/snapshot102d.tar.gz'
+
+
+2026-10-19T21:32:42Z
+Current balance: 106.52 compute units
+Usage rate: 3.08/hr
+Active assignments: 2
+
+Allocation CU estimate 1.8085
+name, memory.used [MiB], utilization.gpu [%]
+NVIDIA L4, 10998 MiB, 100 %
+4256 python3 -u /content/exp102c/worker.py --phase confirm
+6260 /bin/sh -c pgrep -af 'worker.py'
+2026-10-19T21:30:08Z EVAL lora_s33 arc 288/400 seconds=5.5
+2026-10-19T21:30:08Z EVAL lora_s33 arc 320/400 seconds=5.9
+2026-10-19T21:30:09Z EVAL lora_s33 arc 352/400 seconds=7.0
+2026-10-19T21:30:10Z EVAL lora_s33 arc 384/400 seconds=7.6
+2026-10-19T21:30:10Z EVAL lora_s33 arc 400/400 seconds=7.8
+2026-10-19T21:30:10Z SCORE lora_s33 arc n=400 acc=0.835000
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+2026-10-19T21:31:00Z EVAL lora_s33 gsm 24/500 seconds=50.1
+2026-10-19T21:31:48Z EVAL lora_s33 gsm 48/500 seconds=98.4
+DONE ['confirm_full_s22_DONE.json', 'confirm_full_s11_DONE.json', 'confirm_full_s33_DONE.json', 'confirm_lora_s11_DONE.json', 'confirm_lora_s22_DONE.json', 'confirm_base_DONE.json']
+
+[colab] Downloaded '/content/exp102c/snapshot102d.tar.gz' to '/workspace/work/tig/102d-fullft-vs-lora-3seeds/results/snapshot102d.tar.gz'
+
+
+2026-10-19T21:33:35Z
+Current balance: 106.52 compute units
+Usage rate: 3.08/hr
+Active assignments: 2
+
+Allocation CU estimate 1.8349
+name, memory.used [MiB], utilization.gpu [%]
+NVIDIA L4, 11078 MiB, 93 %
+4256 python3 -u /content/exp102c/worker.py --phase confirm
+6529 /bin/sh -c pgrep -af 'worker.py'
+2026-10-19T21:30:09Z EVAL lora_s33 arc 352/400 seconds=7.0
+2026-10-19T21:30:10Z EVAL lora_s33 arc 384/400 seconds=7.6
+2026-10-19T21:30:10Z EVAL lora_s33 arc 400/400 seconds=7.8
+2026-10-19T21:30:10Z SCORE lora_s33 arc n=400 acc=0.835000
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+2026-10-19T21:31:00Z EVAL lora_s33 gsm 24/500 seconds=50.1
+2026-10-19T21:31:48Z EVAL lora_s33 gsm 48/500 seconds=98.4
+2026-10-19T21:32:39Z EVAL lora_s33 gsm 72/500 seconds=149.4
+2026-10-19T21:33:28Z EVAL lora_s33 gsm 96/500 seconds=198.3
+DONE ['confirm_full_s22_DONE.json', 'confirm_full_s11_DONE.json', 'confirm_full_s33_DONE.json', 'confirm_lora_s11_DONE.json', 'confirm_lora_s22_DONE.json', 'confirm_base_DONE.json']
+
+[colab] Downloaded '/content/exp102c/snapshot102d.tar.gz' to '/workspace/work/tig/102d-fullft-vs-lora-3seeds/results/snapshot102d.tar.gz'
+
+
+2026-10-19T21:34:49Z
+Current balance: 106.52 compute units
+Usage rate: 3.08/hr
+Active assignments: 2
+
+Allocation CU estimate 1.8575
+Kernel heartbeat failed; collecting independent snapshot: TimeoutExpired
+[colab] Downloaded '/content/exp102c/snapshot102d.tar.gz' to '/workspace/work/tig/102d-fullft-vs-lora-3seeds/results/snapshot102d.tar.gz'
+
+
+2026-10-19T21:35:51Z
+Current balance: 106.27 compute units
+Usage rate: 3.08/hr
+Active assignments: 2
+
+Allocation CU estimate 1.8892
+name, memory.used [MiB], utilization.gpu [%]
+NVIDIA L4, 11118 MiB, 94 %
+4256 python3 -u /content/exp102c/worker.py --phase confirm
+7072 /bin/sh -c pgrep -af 'worker.py'
+2026-10-19T21:30:10Z EVAL lora_s33 arc 400/400 seconds=7.8
+2026-10-19T21:30:10Z SCORE lora_s33 arc n=400 acc=0.835000
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+2026-10-19T21:31:00Z EVAL lora_s33 gsm 24/500 seconds=50.1
+2026-10-19T21:31:48Z EVAL lora_s33 gsm 48/500 seconds=98.4
+2026-10-19T21:32:39Z EVAL lora_s33 gsm 72/500 seconds=149.4
+2026-10-19T21:33:28Z EVAL lora_s33 gsm 96/500 seconds=198.3
+2026-10-19T21:34:21Z EVAL lora_s33 gsm 120/500 seconds=250.7
+2026-10-19T21:35:12Z EVAL lora_s33 gsm 144/500 seconds=302.0
+DONE ['confirm_full_s22_DONE.json', 'confirm_full_s11_DONE.json', 'confirm_full_s33_DONE.json', 'confirm_lora_s11_DONE.json', 'confirm_lora_s22_DONE.json', 'confirm_base_DONE.json']
+
+[colab] Downloaded '/content/exp102c/snapshot102d.tar.gz' to '/workspace/work/tig/102d-fullft-vs-lora-3seeds/results/snapshot102d.tar.gz'
+
+
+2026-10-19T21:36:56Z
+Current balance: 106.27 compute units
+Usage rate: 3.08/hr
+Active assignments: 2
+
+Allocation CU estimate 1.9158
+name, memory.used [MiB], utilization.gpu [%]
+NVIDIA L4, 11118 MiB, 100 %
+4256 python3 -u /content/exp102c/worker.py --phase confirm
+7397 /bin/sh -c pgrep -af 'worker.py'
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+2026-10-19T21:31:00Z EVAL lora_s33 gsm 24/500 seconds=50.1
+2026-10-19T21:31:48Z EVAL lora_s33 gsm 48/500 seconds=98.4
+2026-10-19T21:32:39Z EVAL lora_s33 gsm 72/500 seconds=149.4
+2026-10-19T21:33:28Z EVAL lora_s33 gsm 96/500 seconds=198.3
+2026-10-19T21:34:21Z EVAL lora_s33 gsm 120/500 seconds=250.7
+2026-10-19T21:35:12Z EVAL lora_s33 gsm 144/500 seconds=302.0
+2026-10-19T21:36:01Z EVAL lora_s33 gsm 168/500 seconds=350.8
+2026-10-19T21:36:53Z EVAL lora_s33 gsm 192/500 seconds=402.7
+DONE ['confirm_full_s22_DONE.json', 'confirm_full_s11_DONE.json', 'confirm_full_s33_DONE.json', 'confirm_lora_s11_DONE.json', 'confirm_lora_s22_DONE.json', 'confirm_base_DONE.json']
+
+[colab] Downloaded '/content/exp102c/snapshot102d.tar.gz' to '/workspace/work/tig/102d-fullft-vs-lora-3seeds/results/snapshot102d.tar.gz'
+
+
+2026-10-19T21:37:49Z
+Current balance: 106.27 compute units
+Usage rate: 3.08/hr
+Active assignments: 2
+
+Allocation CU estimate 1.9435
+name, memory.used [MiB], utilization.gpu [%]
+NVIDIA L4, 11118 MiB, 92 %
+4256 python3 -u /content/exp102c/worker.py --phase confirm
+7630 /bin/sh -c pgrep -af 'worker.py'
+2026-10-19T21:31:00Z EVAL lora_s33 gsm 24/500 seconds=50.1
+2026-10-19T21:31:48Z EVAL lora_s33 gsm 48/500 seconds=98.4
+2026-10-19T21:32:39Z EVAL lora_s33 gsm 72/500 seconds=149.4
+2026-10-19T21:33:28Z EVAL lora_s33 gsm 96/500 seconds=198.3
+2026-10-19T21:34:21Z EVAL lora_s33 gsm 120/500 seconds=250.7
+2026-10-19T21:35:12Z EVAL lora_s33 gsm 144/500 seconds=302.0
+2026-10-19T21:36:01Z EVAL lora_s33 gsm 168/500 seconds=350.8
+2026-10-19T21:36:53Z EVAL lora_s33 gsm 192/500 seconds=402.7
+2026-10-19T21:37:40Z EVAL lora_s33 gsm 216/500 seconds=450.5
+DONE ['confirm_full_s22_DONE.json', 'confirm_full_s11_DONE.json', 'confirm_full_s33_DONE.json', 'confirm_lora_s11_DONE.json', 'confirm_lora_s22_DONE.json', 'confirm_base_DONE.json']
+
+[colab] Downloaded '/content/exp102c/snapshot102d.tar.gz' to '/workspace/work/tig/102d-fullft-vs-lora-3seeds/results/snapshot102d.tar.gz'
+
+
+2026-10-19T21:38:41Z
+Current balance: 106.27 compute units
+Usage rate: 3.08/hr
+Active assignments: 2
+
+Allocation CU estimate 1.9663
+name, memory.used [MiB], utilization.gpu [%]
+NVIDIA L4, 11118 MiB, 94 %
+4256 python3 -u /content/exp102c/worker.py --phase confirm
+7861 /bin/sh -c pgrep -af 'worker.py'
+2026-10-19T21:31:48Z EVAL lora_s33 gsm 48/500 seconds=98.4
+2026-10-19T21:32:39Z EVAL lora_s33 gsm 72/500 seconds=149.4
+2026-10-19T21:33:28Z EVAL lora_s33 gsm 96/500 seconds=198.3
+2026-10-19T21:34:21Z EVAL lora_s33 gsm 120/500 seconds=250.7
+2026-10-19T21:35:12Z EVAL lora_s33 gsm 144/500 seconds=302.0
+2026-10-19T21:36:01Z EVAL lora_s33 gsm 168/500 seconds=350.8
+2026-10-19T21:36:53Z EVAL lora_s33 gsm 192/500 seconds=402.7
+2026-10-19T21:37:40Z EVAL lora_s33 gsm 216/500 seconds=450.5
+2026-10-19T21:38:29Z EVAL lora_s33 gsm 240/500 seconds=499.5
+DONE ['confirm_full_s22_DONE.json', 'confirm_full_s11_DONE.json', 'confirm_full_s33_DONE.json', 'confirm_lora_s11_DONE.json', 'confirm_lora_s22_DONE.json', 'confirm_base_DONE.json']
+
+[colab] Downloaded '/content/exp102c/snapshot102d.tar.gz' to '/workspace/work/tig/102d-fullft-vs-lora-3seeds/results/snapshot102d.tar.gz'
+
+
+2026-10-19T21:39:35Z
+Current balance: 106.27 compute units
+Usage rate: 3.08/hr
+Active assignments: 2
+
+Allocation CU estimate 1.9888
+name, memory.used [MiB], utilization.gpu [%]
+NVIDIA L4, 11118 MiB, 95 %
+4256 python3 -u /content/exp102c/worker.py --phase confirm
+8099 /bin/sh -c pgrep -af 'worker.py'
+2026-10-19T21:32:39Z EVAL lora_s33 gsm 72/500 seconds=149.4
+2026-10-19T21:33:28Z EVAL lora_s33 gsm 96/500 seconds=198.3
+2026-10-19T21:34:21Z EVAL lora_s33 gsm 120/500 seconds=250.7
+2026-10-19T21:35:12Z EVAL lora_s33 gsm 144/500 seconds=302.0
+2026-10-19T21:36:01Z EVAL lora_s33 gsm 168/500 seconds=350.8
+2026-10-19T21:36:53Z EVAL lora_s33 gsm 192/500 seconds=402.7
+2026-10-19T21:37:40Z EVAL lora_s33 gsm 216/500 seconds=450.5
+2026-10-19T21:38:29Z EVAL lora_s33 gsm 240/500 seconds=499.5
+2026-10-19T21:39:20Z EVAL lora_s33 gsm 264/500 seconds=550.3
+DONE ['confirm_full_s22_DONE.json', 'confirm_full_s11_DONE.json', 'confirm_full_s33_DONE.json', 'confirm_lora_s11_DONE.json', 'confirm_lora_s22_DONE.json', 'confirm_base_DONE.json']
+
+[colab] Downloaded '/content/exp102c/snapshot102d.tar.gz' to '/workspace/work/tig/102d-fullft-vs-lora-3seeds/results/snapshot102d.tar.gz'
+
+
+2026-10-19T21:40:28Z
+Current balance: 106.01 compute units
+Usage rate: 3.08/hr
+Active assignments: 2
+
+Allocation CU estimate 2.0116
+name, memory.used [MiB], utilization.gpu [%]
+NVIDIA L4, 11118 MiB, 94 %
+4256 python3 -u /content/exp102c/worker.py --phase confirm
+8332 /bin/sh -c pgrep -af 'worker.py'
+2026-10-19T21:33:28Z EVAL lora_s33 gsm 96/500 seconds=198.3
+2026-10-19T21:34:21Z EVAL lora_s33 gsm 120/500 seconds=250.7
+2026-10-19T21:35:12Z EVAL lora_s33 gsm 144/500 seconds=302.0
+2026-10-19T21:36:01Z EVAL lora_s33 gsm 168/500 seconds=350.8
+2026-10-19T21:36:53Z EVAL lora_s33 gsm 192/500 seconds=402.7
+2026-10-19T21:37:40Z EVAL lora_s33 gsm 216/500 seconds=450.5
+2026-10-19T21:38:29Z EVAL lora_s33 gsm 240/500 seconds=499.5
+2026-10-19T21:39:20Z EVAL lora_s33 gsm 264/500 seconds=550.3
+2026-10-19T21:40:15Z EVAL lora_s33 gsm 288/500 seconds=604.6
+DONE ['confirm_full_s22_DONE.json', 'confirm_full_s11_DONE.json', 'confirm_full_s33_DONE.json', 'confirm_lora_s11_DONE.json', 'confirm_lora_s22_DONE.json', 'confirm_base_DONE.json']
+
+[colab] Downloaded '/content/exp102c/snapshot102d.tar.gz' to '/workspace/work/tig/102d-fullft-vs-lora-3seeds/results/snapshot102d.tar.gz'
+
+
+2026-10-19T21:41:32Z
+Current balance: 106.01 compute units
+Usage rate: 3.08/hr
+Active assignments: 2
+
+Allocation CU estimate 2.0344
+name, memory.used [MiB], utilization.gpu [%]
+NVIDIA L4, 11118 MiB, 94 %
+4256 python3 -u /content/exp102c/worker.py --phase confirm
+8566 /bin/sh -c pgrep -af 'worker.py'
+2026-10-19T21:34:21Z EVAL lora_s33 gsm 120/500 seconds=250.7
+2026-10-19T21:35:12Z EVAL lora_s33 gsm 144/500 seconds=302.0
+2026-10-19T21:36:01Z EVAL lora_s33 gsm 168/500 seconds=350.8
+2026-10-19T21:36:53Z EVAL lora_s33 gsm 192/500 seconds=402.7
+2026-10-19T21:37:40Z EVAL lora_s33 gsm 216/500 seconds=450.5
+2026-10-19T21:38:29Z EVAL lora_s33 gsm 240/500 seconds=499.5
+2026-10-19T21:39:20Z EVAL lora_s33 gsm 264/500 seconds=550.3
+2026-10-19T21:40:15Z EVAL lora_s33 gsm 288/500 seconds=604.6
+2026-10-19T21:41:05Z EVAL lora_s33 gsm 312/500 seconds=654.8
+DONE ['confirm_full_s22_DONE.json', 'confirm_full_s11_DONE.json', 'confirm_full_s33_DONE.json', 'confirm_lora_s11_DONE.json', 'confirm_lora_s22_DONE.json', 'confirm_base_DONE.json']
+
+[colab] Downloaded '/content/exp102c/snapshot102d.tar.gz' to '/workspace/work/tig/102d-fullft-vs-lora-3seeds/results/snapshot102d.tar.gz'
+
+
+2026-10-19T21:42:36Z
+Current balance: 106.01 compute units
+Usage rate: 3.08/hr
+Active assignments: 2
+
+Allocation CU estimate 2.0619
+name, memory.used [MiB], utilization.gpu [%]
+NVIDIA L4, 11118 MiB, 94 %
+4256 python3 -u /content/exp102c/worker.py --phase confirm
+8839 /bin/sh -c pgrep -af 'worker.py'
+2026-10-19T21:35:12Z EVAL lora_s33 gsm 144/500 seconds=302.0
+2026-10-19T21:36:01Z EVAL lora_s33 gsm 168/500 seconds=350.8
+2026-10-19T21:36:53Z EVAL lora_s33 gsm 192/500 seconds=402.7
+2026-10-19T21:37:40Z EVAL lora_s33 gsm 216/500 seconds=450.5
+2026-10-19T21:38:29Z EVAL lora_s33 gsm 240/500 seconds=499.5
+2026-10-19T21:39:20Z EVAL lora_s33 gsm 264/500 seconds=550.3
+2026-10-19T21:40:15Z EVAL lora_s33 gsm 288/500 seconds=604.6
+2026-10-19T21:41:05Z EVAL lora_s33 gsm 312/500 seconds=654.8
+2026-10-19T21:41:57Z EVAL lora_s33 gsm 336/500 seconds=707.0
+DONE ['confirm_full_s22_DONE.json', 'confirm_full_s11_DONE.json', 'confirm_full_s33_DONE.json', 'confirm_lora_s11_DONE.json', 'confirm_lora_s22_DONE.json', 'confirm_base_DONE.json']
+
+[colab] Downloaded '/content/exp102c/snapshot102d.tar.gz' to '/workspace/work/tig/102d-fullft-vs-lora-3seeds/results/snapshot102d.tar.gz'
+
+
+2026-10-19T21:43:29Z
+Current balance: 106.01 compute units
+Usage rate: 3.08/hr
+Active assignments: 2
+
+Allocation CU estimate 2.0891
+name, memory.used [MiB], utilization.gpu [%]
+NVIDIA L4, 11118 MiB, 100 %
+4256 python3 -u /content/exp102c/worker.py --phase confirm
+9124 /bin/sh -c pgrep -af 'worker.py'
+2026-10-19T21:36:01Z EVAL lora_s33 gsm 168/500 seconds=350.8
+2026-10-19T21:36:53Z EVAL lora_s33 gsm 192/500 seconds=402.7
+2026-10-19T21:37:40Z EVAL lora_s33 gsm 216/500 seconds=450.5
+2026-10-19T21:38:29Z EVAL lora_s33 gsm 240/500 seconds=499.5
+2026-10-19T21:39:20Z EVAL lora_s33 gsm 264/500 seconds=550.3
+2026-10-19T21:40:15Z EVAL lora_s33 gsm 288/500 seconds=604.6
+2026-10-19T21:41:05Z EVAL lora_s33 gsm 312/500 seconds=654.8
+2026-10-19T21:41:57Z EVAL lora_s33 gsm 336/500 seconds=707.0
+2026-10-19T21:42:47Z EVAL lora_s33 gsm 360/500 seconds=756.6
+DONE ['confirm_full_s22_DONE.json', 'confirm_full_s11_DONE.json', 'confirm_full_s33_DONE.json', 'confirm_lora_s11_DONE.json', 'confirm_lora_s22_DONE.json', 'confirm_base_DONE.json']
+
+[colab] Downloaded '/content/exp102c/snapshot102d.tar.gz' to '/workspace/work/tig/102d-fullft-vs-lora-3seeds/results/snapshot102d.tar.gz'
+
+
+2026-10-19T21:44:44Z
+Current balance: 106.01 compute units
+Usage rate: 3.08/hr
+Active assignments: 2
+
+Allocation CU estimate 2.1117
+Kernel heartbeat failed; collecting independent snapshot: TimeoutExpired
+[colab] Downloaded '/content/exp102c/snapshot102d.tar.gz' to '/workspace/work/tig/102d-fullft-vs-lora-3seeds/results/snapshot102d.tar.gz'
+
+
+2026-10-19T21:45:46Z
+Current balance: 105.75 compute units
+Usage rate: 3.08/hr
+Active assignments: 2
+
+Allocation CU estimate 2.1437
+name, memory.used [MiB], utilization.gpu [%]
+NVIDIA L4, 11118 MiB, 94 %
+4256 python3 -u /content/exp102c/worker.py --phase confirm
+9676 /bin/sh -c pgrep -af 'worker.py'
+2026-10-19T21:38:29Z EVAL lora_s33 gsm 240/500 seconds=499.5
+2026-10-19T21:39:20Z EVAL lora_s33 gsm 264/500 seconds=550.3
+2026-10-19T21:40:15Z EVAL lora_s33 gsm 288/500 seconds=604.6
+2026-10-19T21:41:05Z EVAL lora_s33 gsm 312/500 seconds=654.8
+2026-10-19T21:41:57Z EVAL lora_s33 gsm 336/500 seconds=707.0
+2026-10-19T21:42:47Z EVAL lora_s33 gsm 360/500 seconds=756.6
+2026-10-19T21:43:39Z EVAL lora_s33 gsm 384/500 seconds=808.6
+2026-10-19T21:44:28Z EVAL lora_s33 gsm 408/500 seconds=857.8
+2026-10-19T21:45:17Z EVAL lora_s33 gsm 432/500 seconds=907.3
+DONE ['confirm_full_s22_DONE.json', 'confirm_full_s11_DONE.json', 'confirm_full_s33_DONE.json', 'confirm_lora_s11_DONE.json', 'confirm_lora_s22_DONE.json', 'confirm_base_DONE.json']
+
+[colab] Downloaded '/content/exp102c/snapshot102d.tar.gz' to '/workspace/work/tig/102d-fullft-vs-lora-3seeds/results/snapshot102d.tar.gz'
+
+
+2026-10-19T21:46:48Z
+Current balance: 105.75 compute units
+Usage rate: 3.08/hr
+Active assignments: 2
+
+Allocation CU estimate 2.1704
+name, memory.used [MiB], utilization.gpu [%]
+NVIDIA L4, 11118 MiB, 94 %
+4256 python3 -u /content/exp102c/worker.py --phase confirm
+9989 /bin/sh -c pgrep -af 'worker.py'
+2026-10-19T21:39:20Z EVAL lora_s33 gsm 264/500 seconds=550.3
+2026-10-19T21:40:15Z EVAL lora_s33 gsm 288/500 seconds=604.6
+2026-10-19T21:41:05Z EVAL lora_s33 gsm 312/500 seconds=654.8
+2026-10-19T21:41:57Z EVAL lora_s33 gsm 336/500 seconds=707.0
+2026-10-19T21:42:47Z EVAL lora_s33 gsm 360/500 seconds=756.6
+2026-10-19T21:43:39Z EVAL lora_s33 gsm 384/500 seconds=808.6
+2026-10-19T21:44:28Z EVAL lora_s33 gsm 408/500 seconds=857.8
+2026-10-19T21:45:17Z EVAL lora_s33 gsm 432/500 seconds=907.3
+2026-10-19T21:46:07Z EVAL lora_s33 gsm 456/500 seconds=957.2
+DONE ['confirm_full_s22_DONE.json', 'confirm_full_s11_DONE.json', 'confirm_full_s33_DONE.json', 'confirm_lora_s11_DONE.json', 'confirm_lora_s22_DONE.json', 'confirm_base_DONE.json']
+
+[colab] Downloaded '/content/exp102c/snapshot102d.tar.gz' to '/workspace/work/tig/102d-fullft-vs-lora-3seeds/results/snapshot102d.tar.gz'
+
+
+2026-10-19T21:47:40Z
+Current balance: 105.75 compute units
+Usage rate: 3.08/hr
+Active assignments: 2
+
+Allocation CU estimate 2.1968
+name, memory.used [MiB], utilization.gpu [%]
+NVIDIA L4, 8478 MiB, 48 %
+4256 python3 -u /content/exp102c/worker.py --phase confirm
+10211 /bin/sh -c pgrep -af 'worker.py'
+2026-10-19T21:41:57Z EVAL lora_s33 gsm 336/500 seconds=707.0
+2026-10-19T21:42:47Z EVAL lora_s33 gsm 360/500 seconds=756.6
+2026-10-19T21:43:39Z EVAL lora_s33 gsm 384/500 seconds=808.6
+2026-10-19T21:44:28Z EVAL lora_s33 gsm 408/500 seconds=857.8
+2026-10-19T21:45:17Z EVAL lora_s33 gsm 432/500 seconds=907.3
+2026-10-19T21:46:07Z EVAL lora_s33 gsm 456/500 seconds=957.2
+2026-10-19T21:46:56Z EVAL lora_s33 gsm 480/500 seconds=1006.2
+2026-10-19T21:47:36Z EVAL lora_s33 gsm 500/500 seconds=1045.9
+2026-10-19T21:47:36Z SCORE lora_s33 gsm n=500 acc=0.766000
+DONE ['confirm_full_s22_DONE.json', 'confirm_full_s11_DONE.json', 'confirm_full_s33_DONE.json', 'confirm_lora_s33_DONE.json', 'confirm_lora_s11_DONE.json', 'confirm_lora_s22_DONE.json', 'confirm_base_DONE.json']
+
+[colab] Downloaded '/content/exp102c/snapshot102d.tar.gz' to '/workspace/work/tig/102d-fullft-vs-lora-3seeds/results/snapshot102d.tar.gz'
+
+
+2026-10-19T21:48:34Z
+Current balance: 105.75 compute units
+Usage rate: 3.08/hr
+Active assignments: 2
+
+Allocation CU estimate 2.2193
+name, memory.used [MiB], utilization.gpu [%]
+NVIDIA L4, 0 MiB, 0 %
+10448 /bin/sh -c pgrep -af 'worker.py'
+2026-10-19T21:42:47Z EVAL lora_s33 gsm 360/500 seconds=756.6
+2026-10-19T21:43:39Z EVAL lora_s33 gsm 384/500 seconds=808.6
+2026-10-19T21:44:28Z EVAL lora_s33 gsm 408/500 seconds=857.8
+2026-10-19T21:45:17Z EVAL lora_s33 gsm 432/500 seconds=907.3
+2026-10-19T21:46:07Z EVAL lora_s33 gsm 456/500 seconds=957.2
+2026-10-19T21:46:56Z EVAL lora_s33 gsm 480/500 seconds=1006.2
+2026-10-19T21:47:36Z EVAL lora_s33 gsm 500/500 seconds=1045.9
+2026-10-19T21:47:36Z SCORE lora_s33 gsm n=500 acc=0.766000
+2026-10-19T21:47:37Z PHASE COMPLETE confirm
+DONE ['confirm_full_s22_DONE.json', 'confirm_full_s11_DONE.json', 'confirm_full_s33_DONE.json', 'confirm_lora_s33_DONE.json', 'confirm_lora_s11_DONE.json', 'confirm_lora_s22_DONE.json', 'confirm_base_DONE.json']
+
+[colab] Downloaded '/content/exp102c/snapshot102d.tar.gz' to '/workspace/work/tig/102d-fullft-vs-lora-3seeds/results/snapshot102d.tar.gz'
+
+

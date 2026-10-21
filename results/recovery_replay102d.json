@@ -1,0 +1,21 @@
+{
+  "steps": 128,
+  "max_absolute_loss_difference": 0.0,
+  "losses_exactly_match": true,
+  "all_active_lora_seed33_predictions_regenerated": true,
+  "prediction_checks": {
+    "emotion": {
+      "archived_rows": 600,
+      "exact_matches": 600
+    },
+    "arc": {
+      "archived_rows": 400,
+      "exact_matches": 400
+    },
+    "gsm": {
+      "archived_rows": 120,
+      "exact_matches": 120
+    }
+  },
+  "matching_packages": true
+}

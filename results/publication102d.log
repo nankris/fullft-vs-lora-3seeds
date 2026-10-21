@@ -1,0 +1,7 @@
+# The three-seed answer: full fine-tuning versus LoRA
+
+**Verdict: INCONCLUSIVE under the original #102c joint decision rule.** All three paired seeds are complete. This is the registered completion of #102c, not an independent replication.
+
+**Headline: +1.93 percentage points of extra math loss from full FT versus LoRA** (95% paired bootstrap CI -1.13 to +5.00). Positive favors LoRA.
+
+| Method | GSM8K accuracy; change [95% CI] | ARC-Easy accuracy; change [95% CI] | Emotion accuracy; gain [95% CI

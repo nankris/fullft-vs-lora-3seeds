@@ -1,0 +1,16 @@
+{
+  "allocated_epoch": 1792441319.3954008,
+  "CU_per_hour": 1.54,
+  "GPU": "NVIDIA L4",
+  "max_CU": 6,
+  "session": "b10-102d",
+  "account_balance_before": 106.71,
+  "account_floor": 79.8,
+  "note": "Effective start subtracts previous billed allocation duration; excludes downtime; two-minute conservative provisioning allowance",
+  "replacement_actual_start_epoch": 1792445005.1895401,
+  "previous_CU": 1.576700826292568,
+  "stopped_epoch": 1792446551.6316197,
+  "CU_used_estimate": 2.2382343825419744,
+  "finished": true,
+  "note_cost": "Conservative allocation duration times observed 1.54 CU/hour, including provisioning; historic #102c compute excluded"
+}

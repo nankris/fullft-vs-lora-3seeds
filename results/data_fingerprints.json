@@ -1,0 +1,9 @@
+{
+  "emotion": {
+    "train": "27c5e4f1e47ffa42",
+    "validation": "5cae643edfd5aaf3",
+    "test": "bd45cf0a5e0b9690"
+  },
+  "gsm": "59ec1b7f9357c7a2",
+  "arc": "b019ca21ba59e1f3"
+}

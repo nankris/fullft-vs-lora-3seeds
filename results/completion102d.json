@@ -1,0 +1,44 @@
+{
+  "complete": true,
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "registered_verdict": "INCONCLUSIVE",
+  "tokens": {
+    "input_tokens": 784161,
+    "output_tokens": 738874,
+    "scored_output_tokens": 7000
+  },
+  "headline": {
+    "estimate": 1.9333333333333333,
+    "ci": [
+      -1.1333333333333333,
+      5.0
+    ],
+    "verdict": "INCONCLUSIVE"
+  },
+  "timing": {
+    "estimated_minutes": {
+      "setup": 15,
+      "GPU run": 100,
+      "eval": 10,
+      "writeup": 25,
+      "total": 150
+    },
+    "start_ist": "2026-10-20T00:22:32.102455+05:30",
+    "GPU": "NVIDIA L4",
+    "setup_ready_epoch": 1792436163.3481438,
+    "end_ist": "2026-10-20T03:20:42.813142+05:30",
+    "actual_minutes": 178.17851145267485,
+    "per_stage_minutes": {
+      "setup": 126.40168713092802,
+      "GPU run": 12.300465615590413,
+      "eval": 37.95666666666667,
+      "writeup": 1.5196920394897462
+    },
+    "CU_used_estimate": 2.2382343825419744,
+    "stage_method": "Training JSON seconds and task cumulative EVAL logs for new seed only; residual setup includes downloads, provisioning, orchestration and unallocated restart downtime; final writeup after session stop; drafting during the GPU run overlaps those stages"
+  }
+}

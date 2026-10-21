@@ -1,0 +1,21 @@
+Current balance: 105.75 compute units
+Usage rate: 1.54/hr
+Active assignments: 1
+
+Allocation CU estimate 2.2345
+name, memory.used [MiB], utilization.gpu [%]
+NVIDIA L4, 0 MiB, 0 %
+10601 /bin/sh -c pgrep -af 'worker.py'
+2026-10-19T21:42:47Z EVAL lora_s33 gsm 360/500 seconds=756.6
+2026-10-19T21:43:39Z EVAL lora_s33 gsm 384/500 seconds=808.6
+2026-10-19T21:44:28Z EVAL lora_s33 gsm 408/500 seconds=857.8
+2026-10-19T21:45:17Z EVAL lora_s33 gsm 432/500 seconds=907.3
+2026-10-19T21:46:07Z EVAL lora_s33 gsm 456/500 seconds=957.2
+2026-10-19T21:46:56Z EVAL lora_s33 gsm 480/500 seconds=1006.2
+2026-10-19T21:47:36Z EVAL lora_s33 gsm 500/500 seconds=1045.9
+2026-10-19T21:47:36Z SCORE lora_s33 gsm n=500 acc=0.766000
+2026-10-19T21:47:37Z PHASE COMPLETE confirm
+DONE ['confirm_full_s22_DONE.json', 'confirm_full_s11_DONE.json', 'confirm_full_s33_DONE.json', 'confirm_lora_s33_DONE.json', 'confirm_lora_s11_DONE.json', 'confirm_lora_s22_DONE.json', 'confirm_base_DONE.json']
+
+[colab] Downloaded '/content/exp102c/snapshot102d.tar.gz' to '/workspace/work/tig/102d-fullft-vs-lora-3seeds/results/snapshot102d.tar.gz'
+

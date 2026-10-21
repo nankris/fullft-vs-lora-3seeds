@@ -1,0 +1,45 @@
+{
+  "pilot": {
+    "train": {
+      "2": 100,
+      "3": 137,
+      "1": 316,
+      "0": 300,
+      "4": 122,
+      "5": 49
+    },
+    "emotion": {
+      "0": 43,
+      "4": 20,
+      "1": 66,
+      "5": 9,
+      "2": 26,
+      "3": 28
+    }
+  },
+  "confirm": {
+    "train": {
+      "0": 286,
+      "2": 92,
+      "1": 341,
+      "3": 157,
+      "4": 125,
+      "5": 23
+    },
+    "emotion": {
+      "0": 183,
+      "3": 75,
+      "2": 50,
+      "1": 221,
+      "4": 55,
+      "5": 16
+    }
+  },
+  "pilot_train_vs_confirm_train_exact_text_overlap": 0,
+  "pilot_train_vs_confirm_emotion_exact_text_overlap": 0,
+  "pilot_emotion_vs_confirm_train_exact_text_overlap": 0,
+  "pilot_emotion_vs_confirm_emotion_exact_text_overlap": 0,
+  "pilot_train_eval_exact_text_overlap": 0,
+  "confirm_train_eval_exact_text_overlap": 0,
+  "samples_sha256": "d55276c75c1bc1db8dcd4815ab4499bbc99a776dba0c5ca87cc0dbdfbaccd799"
+}

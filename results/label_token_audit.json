@@ -1,0 +1,21 @@
+{
+  "model": "Qwen/Qwen3-0.6B",
+  "labels": [
+    "sadness",
+    "joy",
+    "love",
+    "anger",
+    "fear",
+    "surprise"
+  ],
+  "candidate_token_ids": [
+    50878,
+    15888,
+    2948,
+    19234,
+    8679,
+    12761
+  ],
+  "all_single_token": true,
+  "note": "Local tokenizer audit only; no model evaluation performed."
+}

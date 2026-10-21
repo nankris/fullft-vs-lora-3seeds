@@ -1,0 +1,12 @@
+{
+  "method": "full",
+  "seed": 7,
+  "lr": 1e-05,
+  "steps": 128,
+  "train_input_tokens": 72296,
+  "train_target_tokens": 3072,
+  "seconds": 177.77639961242676,
+  "trainable": 596049920,
+  "peak_gb": 6.357038592,
+  "resumed_from_step": 0
+}

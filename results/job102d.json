@@ -1,0 +1,15 @@
+{
+  "epoch": 1792446524.0906806,
+  "process_state": "",
+  "running": false,
+  "completed": [
+    "confirm_full_s22_DONE.json",
+    "confirm_full_s11_DONE.json",
+    "confirm_full_s33_DONE.json",
+    "confirm_lora_s33_DONE.json",
+    "confirm_lora_s11_DONE.json",
+    "confirm_lora_s22_DONE.json",
+    "confirm_base_DONE.json"
+  ],
+  "budget_deadline": 1792454877.8369591
+}

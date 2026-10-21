@@ -1,0 +1,388 @@
+{
+  "original_20pp_H1": {
+    "estimate": 1.9333333333333333,
+    "ci": [
+      -1.1333333333333333,
+      5.0
+    ],
+    "verdict": "DISPROVEN"
+  },
+  "margin_pp": 3.125,
+  "H1": {
+    "estimate": 1.9333333333333333,
+    "ci": [
+      -1.1333333333333333,
+      5.0
+    ],
+    "verdict": "INCONCLUSIVE"
+  },
+  "H2": {
+    "estimate": 4.163012145737632,
+    "ci": [
+      1.3004031354636563,
+      7.163475530973723
+    ],
+    "verdict": "INCONCLUSIVE"
+  },
+  "H3": {
+    "estimate": -1.1111111111111112,
+    "ci": [
+      -3.6666666666666665,
+      1.2222222222222223
+    ],
+    "verdict": "INCONCLUSIVE"
+  },
+  "valid_math_per_seed": [
+    446,
+    435,
+    441
+  ],
+  "base": {
+    "gsm": {
+      "accuracy": 80.0
+    },
+    "arc": {
+      "accuracy": 83.0
+    },
+    "emotion": {
+      "accuracy": 47.0
+    }
+  },
+  "arms": {
+    "full": {
+      "gsm": {
+        "accuracy": {
+          "estimate": 74.0,
+          "ci": [
+            70.39999999999999,
+            77.46666666666667
+          ]
+        },
+        "change": {
+          "estimate": -6.0,
+          "ci": [
+            -9.599999999999998,
+            -2.533333333333332
+          ]
+        }
+      },
+      "arc": {
+        "accuracy": {
+          "estimate": 83.5,
+          "ci": [
+            79.08333333333334,
+            87.75
+          ]
+        },
+        "change": {
+          "estimate": 0.5,
+          "ci": [
+            -3.5833333333333384,
+            4.5000000000000036
+          ]
+        }
+      },
+      "emotion": {
+        "accuracy": {
+          "estimate": 78.72222222222223,
+          "ci": [
+            75.5,
+            81.77777777777779
+          ]
+        },
+        "change": {
+          "estimate": 31.722222222222225,
+          "ci": [
+            27.0,
+            36.388888888888886
+          ]
+        }
+      }
+    },
+    "lora": {
+      "gsm": {
+        "accuracy": {
+          "estimate": 75.93333333333334,
+          "ci": [
+            72.26666666666667,
+            79.53333333333333
+          ]
+        },
+        "change": {
+          "estimate": -4.066666666666666,
+          "ci": [
+            -7.599999999999996,
+            -0.5333333333333412
+          ]
+        }
+      },
+      "arc": {
+        "accuracy": {
+          "estimate": 84.83333333333334,
+          "ci": [
+            81.08333333333333,
+            88.25
+          ]
+        },
+        "change": {
+          "estimate": 1.8333333333333333,
+          "ci": [
+            -1.083333333333325,
+            4.666666666666663
+          ]
+        }
+      },
+      "emotion": {
+        "accuracy": {
+          "estimate": 79.83333333333333,
+          "ci": [
+            76.61111111111111,
+            82.94444444444444
+          ]
+        },
+        "change": {
+          "estimate": 32.83333333333333,
+          "ci": [
+            28.111111111111114,
+            37.5
+          ]
+        }
+      }
+    }
+  },
+  "seeds": {
+    "full_s11": {
+      "gsm": 75.0,
+      "arc": 86.5,
+      "emotion": 77.5
+    },
+    "full_s22": {
+      "gsm": 73.2,
+      "arc": 81.0,
+      "emotion": 79.0
+    },
+    "full_s33": {
+      "gsm": 73.8,
+      "arc": 83.0,
+      "emotion": 79.66666666666666
+    },
+    "lora_s11": {
+      "gsm": 76.8,
+      "arc": 85.5,
+      "emotion": 80.16666666666666
+    },
+    "lora_s22": {
+      "gsm": 74.4,
+      "arc": 85.5,
+      "emotion": 78.66666666666666
+    },
+    "lora_s33": {
+      "gsm": 76.6,
+      "arc": 83.5,
+      "emotion": 80.66666666666666
+    }
+  },
+  "tokens": {
+    "base": {
+      "gsm": {
+        "input_tokens": 43816,
+        "output_tokens": 128501,
+        "scored_output_tokens": 0
+      },
+      "arc": {
+        "input_tokens": 27574,
+        "output_tokens": 0,
+        "scored_output_tokens": 400
+      },
+      "emotion": {
+        "input_tokens": 40633,
+        "output_tokens": 0,
+        "scored_output_tokens": 600
+      }
+    },
+    "full_s11": {
+      "gsm": {
+        "input_tokens": 43816,
+        "output_tokens": 82522,
+        "scored_output_tokens": 0
+      },
+      "arc": {
+        "input_tokens": 27574,
+        "output_tokens": 0,
+        "scored_output_tokens": 400
+      },
+      "emotion": {
+        "input_tokens": 40633,
+        "output_tokens": 0,
+        "scored_output_tokens": 600
+      }
+    },
+    "full_s22": {
+      "gsm": {
+        "input_tokens": 43816,
+        "output_tokens": 78565,
+        "scored_output_tokens": 0
+      },
+      "arc": {
+        "input_tokens": 27574,
+        "output_tokens": 0,
+        "scored_output_tokens": 400
+      },
+      "emotion": {
+        "input_tokens": 40633,
+        "output_tokens": 0,
+        "scored_output_tokens": 600
+      }
+    },
+    "full_s33": {
+      "gsm": {
+        "input_tokens": 43816,
+        "output_tokens": 99402,
+        "scored_output_tokens": 0
+      },
+      "arc": {
+        "input_tokens": 27574,
+        "output_tokens": 0,
+        "scored_output_tokens": 400
+      },
+      "emotion": {
+        "input_tokens": 40633,
+        "output_tokens": 0,
+        "scored_output_tokens": 600
+      }
+    },
+    "lora_s11": {
+      "gsm": {
+        "input_tokens": 43816,
+        "output_tokens": 114365,
+        "scored_output_tokens": 0
+      },
+      "arc": {
+        "input_tokens": 27574,
+        "output_tokens": 0,
+        "scored_output_tokens": 400
+      },
+      "emotion": {
+        "input_tokens": 40633,
+        "output_tokens": 0,
+        "scored_output_tokens": 600
+      }
+    },
+    "lora_s22": {
+      "gsm": {
+        "input_tokens": 43816,
+        "output_tokens": 123529,
+        "scored_output_tokens": 0
+      },
+      "arc": {
+        "input_tokens": 27574,
+        "output_tokens": 0,
+        "scored_output_tokens": 400
+      },
+      "emotion": {
+        "input_tokens": 40633,
+        "output_tokens": 0,
+        "scored_output_tokens": 600
+      }
+    },
+    "lora_s33": {
+      "gsm": {
+        "input_tokens": 43816,
+        "output_tokens": 111990,
+        "scored_output_tokens": 0
+      },
+      "arc": {
+        "input_tokens": 27574,
+        "output_tokens": 0,
+        "scored_output_tokens": 400
+      },
+      "emotion": {
+        "input_tokens": 40633,
+        "output_tokens": 0,
+        "scored_output_tokens": 600
+      }
+    }
+  },
+  "bootstrap": {
+    "draws": 10000,
+    "seed": 10203,
+    "method": "paired seed resampling then shared item draw across selected seeds, separately per benchmark"
+  },
+  "verdict": "INCONCLUSIVE",
+  "format": {
+    "base": {
+      "format_failure": 52,
+      "no_number": 0,
+      "letter_only": 0,
+      "empty": 0,
+      "capped": 52,
+      "n": 500,
+      "mean_output_tokens": 257.002
+    },
+    "full_s11": {
+      "format_failure": 13,
+      "no_number": 0,
+      "letter_only": 0,
+      "empty": 0,
+      "capped": 13,
+      "n": 500,
+      "mean_output_tokens": 165.044
+    },
+    "full_s22": {
+      "format_failure": 15,
+      "no_number": 0,
+      "letter_only": 0,
+      "empty": 0,
+      "capped": 15,
+      "n": 500,
+      "mean_output_tokens": 157.13
+    },
+    "full_s33": {
+      "format_failure": 25,
+      "no_number": 0,
+      "letter_only": 0,
+      "empty": 0,
+      "capped": 25,
+      "n": 500,
+      "mean_output_tokens": 198.804
+    },
+    "lora_s11": {
+      "format_failure": 48,
+      "no_number": 0,
+      "letter_only": 0,
+      "empty": 0,
+      "capped": 48,
+      "n": 500,
+      "mean_output_tokens": 228.73
+    },
+    "lora_s22": {
+      "format_failure": 59,
+      "no_number": 0,
+      "letter_only": 0,
+      "empty": 0,
+      "capped": 59,
+      "n": 500,
+      "mean_output_tokens": 247.058
+    },
+    "lora_s33": {
+      "format_failure": 44,
+      "no_number": 0,
+      "letter_only": 0,
+      "empty": 0,
+      "capped": 44,
+      "n": 500,
+      "mean_output_tokens": 223.98
+    }
+  },
+  "seeds_included": [
+    11,
+    22,
+    33
+  ],
+  "registered_seeds": [
+    11,
+    22,
+    33
+  ],
+  "analysis_scope": "Registered complete confirmation"
+}

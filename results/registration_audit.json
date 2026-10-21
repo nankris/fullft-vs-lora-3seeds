@@ -1,0 +1,9 @@
+{
+  "registration_commit": "c3a229c83c34d2715e903e9e6fe9c7e860cea8b1",
+  "commit_epoch": 1792367010,
+  "config_registered_epoch": 1792367010.6451445,
+  "confirm_worker_start_epoch": 1792367024.1780317,
+  "margin_pp": 3.125,
+  "all_registered_before_confirmation": true,
+  "note": "Sealed README/config precede original confirmatory worker. Current incomplete-analysis scripts do not replace that protocol."
+}

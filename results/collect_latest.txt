@@ -1,0 +1,22 @@
+Current balance: 109.76 compute units
+Usage rate: 1.54/hr
+Active assignments: 1
+
+Allocation CU estimate 0.0904
+name, memory.used [MiB], utilization.gpu [%]
+NVIDIA L4, 0 MiB, 0 %
+9814 python3 -u /content/exp102c/worker.py --phase confirm
+9972 /bin/sh -c pgrep -af 'worker.py'
+  "packages": {
+    "torch": "2.11.0+cu130",
+    "transformers": "4.57.1",
+    "peft": "0.17.1",
+    "datasets": "4.2.0",
+    "accelerate": "1.15.0"
+  },
+  "nvidia_smi": "Mon Oct 19 18:55:36 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 580.82.07              Driver Version: 580.82.07      CUDA Version: 13.0     |\n+-----------------------------------------+------------------------+----------------------+\n| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA L4                      Off |   00000000:00:03.0 Off |                    0 |\n| N/A   41C    P8             12W /   72W |       0MiB /  23034MiB |      0%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n\n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|  No running processes found                                                             |\n+-----------------------------------------------------------------------------------------+"
+}
+DONE ['confirm_full_s22_DONE.json', 'confirm_full_s11_DONE.json', 'confirm_lora_s11_DONE.json', 'confirm_lora_s22_DONE.json', 'confirm_base_DONE.json']
+
+[colab] Downloaded '/content/exp102c/snapshot102d.tar.gz' to '/workspace/work/tig/102d-fullft-vs-lora-3seeds/results/snapshot102d.tar.gz'
+

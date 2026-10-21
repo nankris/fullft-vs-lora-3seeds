@@ -1,0 +1,41 @@
+{
+  "scope": "Post-hoc exploratory sensitivity; primary numeric-parser metric and registered hypotheses unchanged",
+  "rule": "Every capped response incorrect, including numeric matches",
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "base_accuracy": 78.4,
+  "arms": {
+    "full": {
+      "accuracy": 73.93333333333332,
+      "change": -4.466666666666667
+    },
+    "lora": {
+      "accuracy": 74.13333333333333,
+      "change": -4.266666666666667
+    }
+  },
+  "extra_full_loss": {
+    "estimate": 0.2,
+    "ci": [
+      -3.0666666666666664,
+      3.3333333333333335
+    ]
+  },
+  "capped_matches": {
+    "base": 8,
+    "full_s11": 0,
+    "full_s22": 0,
+    "full_s33": 1,
+    "lora_s11": 10,
+    "lora_s22": 9,
+    "lora_s33": 8
+  },
+  "bootstrap": {
+    "draws": 10000,
+    "RNG": 10204,
+    "method": "paired seeds then item indices shared across selected seeds"
+  }
+}

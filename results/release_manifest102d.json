@@ -1,0 +1,35 @@
+{
+  "created_utc": "2026-10-19T21:50:42.941914+00:00",
+  "complete_seeds": [
+    11,
+    22,
+    33
+  ],
+  "scientific_scripts_unchanged": true,
+  "blog_words": 1608,
+  "visually_inspected": [
+    "accuracy.png",
+    "table.png",
+    "forgetting_gap.png",
+    "seed_and_format.png",
+    "diagram.png"
+  ],
+  "files": {
+    "README.md": "1954bb46bbd1a0535508209fdf13ba618781f474e21b1dbfe5f7c7d3ff79c973",
+    "writeup.md": "a39f7df398ed5d07a009f214e5c4e6c10ccf3a3dbe43a0e0a9ed8d6d0ec99440",
+    "blog.md": "19707ca72db684b86edb4c1301763464dfa007bf07ebbba2f6200e753e7f297f",
+    "figures/accuracy.png": "de8ddc5701ba8a5ce3368b9add7e68eb76a3998da5aec8aa378b8fda1808e973",
+    "figures/colab_run.txt": "174cdf79007b0ee04cf8eb496180d3b0853c435f0b94081ba7074ab41c5febaa",
+    "figures/diagram.excalidraw": "5865c17363cc060ea5513598b21883bd8738be9e3e5a8a436e4fa59df51a4e8f",
+    "figures/diagram.png": "bf35db465072e89cfff59adf342664d7fb41577947ee71e39b597d19bacd06e2",
+    "figures/forgetting_gap.png": "0ace14a61dd717c6686b0fa534f9f540a796c514144e864924fb4382094b8ad8",
+    "figures/seed_and_format.png": "9dfc9442a2694b0ba49909702b8049805736d0559b2196a9be838c07b342b4ac",
+    "figures/table.png": "f161e60560064387c7df072e77a8a5a71798567a31c3f420d501848c3d2c9ea8",
+    "results/summary.json": "20fcbbb623f0c66324f75d03970e4cc33509be7e9814419e3ce0aeaa36e29409",
+    "results/main_results.csv": "a7f79b13acadd55faa7f1863c4e30a97d8ba01185e05e17a4112571d60a9fa5b",
+    "results/truncation_sensitivity.json": "e62bc01a8ca89abaad8a045ed4f3c71a0498c90c9b671de7e0281719548e2fe2",
+    "results/compute102d.json": "67853a67b3536e8e419206d3b29e76ea61f16824ae4649278fad04e444361bcc",
+    "results/recovery_replay102d.json": "e6ff2010d1e01b206825261684676e4ebafa0d5778a0778f20b5fdc91b49f3b3",
+    "results/samples.json": "d55276c75c1bc1db8dcd4815ab4499bbc99a776dba0c5ca87cc0dbdfbaccd799"
+  }
+}

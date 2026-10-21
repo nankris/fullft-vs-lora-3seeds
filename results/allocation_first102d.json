@@ -1,0 +1,12 @@
+{
+  "allocated_epoch": 1792435923.2058606,
+  "CU_per_hour": 1.54,
+  "GPU": "NVIDIA L4",
+  "max_CU": 6,
+  "session": "b10-102d",
+  "account_balance_before": 109.79,
+  "account_floor": 79.8,
+  "note": "Conservative start two minutes before recording, includes provisioning",
+  "terminated_epoch": 1792439609.0,
+  "CU_used_estimate": 1.576700826292568
+}

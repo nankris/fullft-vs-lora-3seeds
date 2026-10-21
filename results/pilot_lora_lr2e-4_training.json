@@ -1,0 +1,12 @@
+{
+  "method": "lora",
+  "seed": 7,
+  "lr": 0.0002,
+  "steps": 128,
+  "train_input_tokens": 72296,
+  "train_target_tokens": 3072,
+  "seconds": 203.76701831817627,
+  "trainable": 10092544,
+  "peak_gb": 3.239000064,
+  "resumed_from_step": 0
+}
