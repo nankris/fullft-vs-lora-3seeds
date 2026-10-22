@@ -1,5 +1,5 @@
 import subprocess,pathlib
-R=pathlib.Path('/content/exp102c')
+R=pathlib.Path('/content/fullft_lora')
 print(subprocess.getoutput("ps -eo pid,stat,comm | tail -30"))
 print([(p.name,p.stat().st_size) for p in R.glob('*log')])
 for p in R.glob('*log'):

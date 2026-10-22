@@ -46,7 +46,7 @@ Changes are percentage points from the same unadapted model. Adapted accuracies 
 - H2: same comparison on common valid-format items: {st(s['H2'])} pp; **{s['H2']['verdict']}**. Included items per paired seed: {s['valid_math_per_seed']} of 500.
 - H3: full-FT minus LoRA emotion gain falls within +/-3 pp: {st(s['H3'])} pp; **{s['H3']['verdict']}**.
 
-Hari's original H1 was at least 20 pp. The pilot gap was {c['pilot_gap_pp']:.4f} pp; the separately committed mapping yielded {c['margin_pp']:.4f} pp for confirmation. This is a narrower hypothesis if the margin is below 20, not evidence for the original magnitude. Configuration and pilot scores are in results/confirm_config.json. The original 20-point H1 verdict is {s['original_20pp_H1']['verdict']}, using the same confidence interval against 20 pp.
+My original H1 was at least 20 pp. The pilot gap was {c['pilot_gap_pp']:.4f} pp; the separately committed mapping yielded {c['margin_pp']:.4f} pp for confirmation. This is a narrower hypothesis if the margin is below 20, not evidence for the original magnitude. Configuration and pilot scores are in results/confirm_config.json. The original 20-point H1 verdict is {s['original_20pp_H1']['verdict']}, using the same confidence interval against 20 pp.
 
 ## Math response audit
 
@@ -60,7 +60,7 @@ Failure categories overlap. Adapted counts pool three runs of the same 500 items
 
 ## What ran
 
-Pilot: Qwen/Qwen3-0.6B, 1,024 emotion training examples, 192 emotion validation items, 64 fresh GSM8K items and 100 ARC-Easy items. Full FT swept 1e-5/5e-5; rank-16 all-linear LoRA swept 5e-5/2e-4. Each method selected the learning rate with highest target validation accuracy; ties selected the smaller rate. Confirmation used Qwen/Qwen3-1.7B on disjoint text and item samples, 1,024 new emotion training examples, 500 GSM8K test items excluding #102/#102b, 400 ARC-Easy and 600 emotion test items. Three training seeds: 11, 22, 33. Selected LRs: full FT {c['full_lr']:g}, LoRA {c['lora_lr']:g}. All arms used 128 steps, effective batch 8, Adafactor, response-only loss, sequence length 192. Training left-truncated the prompt to reserve answer tokens; evaluation did not truncate inputs. Emotion accuracy uses the sampled natural class mix, not a balanced-class metric. FP32 stored weights/optimizer updates, bf16 autocast, no quantization. LoRA rank 16, alpha 32, dropout 0, all-linear. Model revisions and software versions are saved in results/*_environment.json.
+Pilot: Qwen/Qwen3-0.6B, 1,024 emotion training examples, 192 emotion validation items, 64 fresh GSM8K items and 100 ARC-Easy items. Full FT swept 1e-5/5e-5; rank-16 all-linear LoRA swept 5e-5/2e-4. Each method selected the learning rate with highest target validation accuracy; ties selected the smaller rate. Confirmation used Qwen/Qwen3-1.7B on disjoint text and item samples, 1,024 new emotion training examples, 500 GSM8K test items excluding the items used in my two earlier experiments, 400 ARC-Easy and 600 emotion test items. Three training seeds: 11, 22, 33. Selected LRs: full FT {c['full_lr']:g}, LoRA {c['lora_lr']:g}. All arms used 128 steps, effective batch 8, Adafactor, response-only loss, sequence length 192. Training left-truncated the prompt to reserve answer tokens; evaluation did not truncate inputs. Emotion accuracy uses the sampled natural class mix, not a balanced-class metric. FP32 stored weights/optimizer updates, bf16 autocast, no quantization. LoRA rank 16, alpha 32, dropout 0, all-linear. Model revisions and software versions are saved in results/*_environment.json.
 
 Math generation used greedy decoding with thinking disabled and a 384-token cap. The parser prioritizes boxed values, explicit answer markers, then the last number and compares exact rational values. Raw responses, token counts, cap flags and no-number/letter-only/empty flags are saved per item. Format failure includes capped outputs even when a number is parseable; H2 uses the intersection of valid-format outputs in both arms for each seed. ARC/emotion choose the largest restricted next-token label logit. These are classification scores, not unconstrained answer quality.
 
@@ -84,7 +84,7 @@ Confirmation evaluated {token_totals['input_tokens']:,} input tokens, generated 
 
 ## Reproduction, compute and evidence
 
-Run scripts/validate.py, scripts/analyze.py, then scripts/report.py using /workspace/tools/mlenv/bin/python. Raw predictions, samples, revisions, pilot selection, timing and compute accounting are under results/. See figures/colab_run.txt for hardware and timestamped training/evaluation logs. The named Colab session b9-102c was stopped after completion; no other session was accessed or stopped. Local git only, no push.
+Run scripts/validate.py, scripts/analyze.py, then scripts/report.py with a Python environment that has numpy and matplotlib. Raw predictions, samples, revisions, pilot selection, timing and compute accounting are under results/. See figures/colab_run.txt for hardware and timestamped training/evaluation logs. The Colab session fullft-lora was stopped after completion.
 
 {timing}
 

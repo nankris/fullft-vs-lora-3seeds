@@ -8,7 +8,7 @@ p=O/'checkpoint_inventory.json'
 def download(part,target):
  dest=target/pathlib.Path(part['path']).name
  if dest.exists() and dest.stat().st_size==part['bytes']:return True
- cp=subprocess.run(['colab','download','-s','b9-102c',part['path'],str(dest.with_name(dest.name+'.tmp'))],capture_output=True,text=True,timeout=50)
+ cp=subprocess.run(['colab','download','-s','fullft-lora',part['path'],str(dest.with_name(dest.name+'.tmp'))],capture_output=True,text=True,timeout=50)
  if cp.returncode:print(cp.stdout,cp.stderr,flush=True);return False
  tmp=dest.with_name(dest.name+'.tmp')
  if tmp.stat().st_size!=part['bytes']:return False

@@ -31,7 +31,7 @@ for name in ['accuracy.png','forgetting_gap.png','seed_and_format.png','pilot_le
   if name!='diagram.png':assert im.info.get('dpi',(0,0))[0]>=149
 hardware=(R/'figures/colab_run.txt').read_text();assert 'NVIDIA L4' in hardware and 'TRAIN' in hardware and 'EVAL' in hardware
 acct=json.loads((O/'compute_accounting.json').read_text());assert acct['allocated_CU_estimate']<6
-assert '[b9-102c]' not in subprocess.check_output(['colab','sessions'],text=True)
+assert '[fullft-lora]' not in subprocess.check_output(['colab','sessions'],text=True)
 t=json.loads((O/'timing.json').read_text());assert abs(sum(t['stage_minutes'].values())-t['actual_minutes'])<.01
 assert min(t['stage_minutes'].values())>=0
 print(f'PASS: {n} included predictions, {len(C["complete_paired_seeds"])} complete pairs, incomplete registered verdict, publication files, budget and stopped session')

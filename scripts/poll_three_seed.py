@@ -1,5 +1,5 @@
 import pathlib,subprocess,time,json
-R=pathlib.Path('/content/exp102c')
+R=pathlib.Path('/content/fullft_lora')
 print(subprocess.getoutput('nvidia-smi --query-gpu=name,memory.used,utilization.gpu --format=csv'))
 print(subprocess.getoutput("pgrep -af 'worker.py'"))
 p=R/'run102d.log'

@@ -23,11 +23,11 @@ My headline result: **full fine-tuning's extra math loss was {stat(s['H1'])}.** 
 
 ## Why I ran this again
 
-Experiment #102 looked dramatic. After adapting Qwen3-4B to news classification, full fine-tuning went from 90.5% to zero on its 200 math questions. LoRA barely moved.
+My first experiment in this series looked dramatic. After adapting Qwen3-4B to news classification, full fine-tuning went from 90.5% to zero on its 200 math questions. LoRA barely moved.
 
 Then I opened the responses. Full fine-tuning had answered every math question with a classification letter. A model saying “B” instead of solving a word problem has failed the application. That observation alone cannot tell us how much mathematical knowledge its weights have lost.
 
-The next experiment, #102b, compared two ways of placing LoRA adapters. Its interval still crossed zero. Neither experiment established the clean, large full-FT-versus-LoRA forgetting claim I wanted to test here.
+The next experiment compared two ways of placing LoRA adapters. Its interval still crossed zero. Neither experiment established the clean, large full-FT-versus-LoRA forgetting claim I wanted to test here.
 
 This time I changed the model and adaptation task, tuned learning rates in a separate pilot, repeated training three times, and made answer-format failure its own recorded outcome. I also kept the old evaluation questions out of the new math sample.
 

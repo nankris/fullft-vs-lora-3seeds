@@ -1,6 +1,6 @@
 import pathlib,time,subprocess,json,os
 from google.colab import runtime
-R=pathlib.Path('/content/exp102c');a=json.loads((R/'results/allocation_102d.json').read_text());deadline=a['allocated_epoch']+5.8/a['CU_per_hour']*3600
+R=pathlib.Path('/content/fullft_lora');a=json.loads((R/'results/allocation_102d.json').read_text());deadline=a['allocated_epoch']+5.8/a['CU_per_hour']*3600
 while True:
  if time.time()>deadline:
   print('5.8 CU budget watchdog release',flush=True);runtime.unassign();break

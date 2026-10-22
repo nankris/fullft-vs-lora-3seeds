@@ -1,6 +1,6 @@
-"""Only 102d orchestration. Source scientific scripts remain byte-identical."""
+"""Orchestration for the three-seed run only. Source scientific scripts are untouched."""
 import pathlib,json,time,subprocess,tarfile,sys
-R=pathlib.Path(__file__).resolve().parents[1];O=R/'results';SESSION='b10-102d'
+R=pathlib.Path(__file__).resolve().parents[1];O=R/'results';SESSION='fullft-lora-recovery'
 def call(args,timeout=90):
  p=subprocess.run(args,capture_output=True,text=True,timeout=timeout)
  if p.returncode:raise RuntimeError(p.stdout+p.stderr)
@@ -11,9 +11,9 @@ if sys.argv[1]=='collect':
  a=json.loads((O/'allocation_102d.json').read_text());cu=(time.time()-a['allocated_epoch'])/3600*a['CU_per_hour'];print('Allocation CU estimate',round(cu,4))
  if cu>5.8:
   print(call(['colab','stop','-s',SESSION]));raise SystemExit('Budget safety stop')
- try:print(call(['colab','exec','-s',SESSION,'--timeout','15','-f',str(R/'scripts/poll_102d.py')],25))
+ try:print(call(['colab','exec','-s',SESSION,'--timeout','15','-f',str(R/'scripts/poll_three_seed.py')],25))
  except Exception as e:print('Kernel heartbeat failed; collecting independent snapshot:',type(e).__name__)
- print(call(['colab','download','-s',SESSION,'/content/exp102c/snapshot102d.tar.gz',str(O/'snapshot102d.tar.gz')],55))
+ print(call(['colab','download','-s',SESSION,'/content/fullft_lora/snapshot102d.tar.gz',str(O/'snapshot102d.tar.gz')],55))
  with tarfile.open(O/'snapshot102d.tar.gz') as t:
   for m in t.getmembers():
    if not m.isfile() or '..' in m.name:continue

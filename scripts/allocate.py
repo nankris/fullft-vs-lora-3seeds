@@ -1,5 +1,5 @@
-"""Retry only b9-102c; preserve the original two-hour slot deadline across restarts."""
-import subprocess,time,pathlib,json,re,datetime
+"""Retry only fullft-lora; preserve the original two-hour slot deadline across restarts."""
+import subprocess,time,pathlib,json,re,datetime,os
 R=pathlib.Path(__file__).resolve().parents[1];O=R/'results'
 def call(a):
  p=subprocess.run(a,capture_output=True,text=True);print(datetime.datetime.now(datetime.timezone.utc).isoformat(),a,p.stdout,p.stderr,flush=True);return p
@@ -11,23 +11,23 @@ w=json.load(open(state))
 while time.time()<w['deadline_epoch']:
  time.sleep(max(0,min(300-(time.time()-w['last_attempt_epoch']),w['deadline_epoch']-time.time())))
  if time.time()>=w['deadline_epoch']:break
- floor=float(pathlib.Path('/workspace/work/tig/_batch9/cu_floor.txt').read_text())
+ floor=float(pathlib.Path(os.environ.get('CU_FLOOR_FILE','cu_floor.txt')).read_text())
  u=call(['colab','usage']);match=re.search(r'balance:\s*([\d.]+)',u.stdout)
  if u.returncode or not match:raise SystemExit('Cannot verify balance')
  balance=float(match[1])
  if balance<=floor:
   print('Floor reached; recheck in 15 minutes',flush=True);time.sleep(min(900,max(0,w['deadline_epoch']-time.time())));continue
- p=call(['colab','new','--gpu','L4','-s','b9-102c']);w['last_attempt_epoch']=time.time();json.dump(w,open(state,'w'),indent=2)
+ p=call(['colab','new','--gpu','L4','-s','fullft-lora']);w['last_attempt_epoch']=time.time();json.dump(w,open(state,'w'),indent=2)
  if p.returncode:continue
  json.dump({'allocated_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'allocated_epoch':time.time(),'balance_start':balance,'prior_usage':u.stdout,'max_CU':6,'assumed_L4_CU_hour':1.54},open(O/'allocation.json','w'),indent=2)
  try:
-  tmp=R/'scripts'/'remote_mkdir.py';tmp.write_text("import os; os.makedirs('/content/exp102c/results',exist_ok=True)\n")
-  if call(['colab','exec','-s','b9-102c','-f',str(tmp)]).returncode:raise RuntimeError('mkdir failed')
+  tmp=R/'scripts'/'remote_mkdir.py';tmp.write_text("import os; os.makedirs('/content/fullft_lora/results',exist_ok=True)\n")
+  if call(['colab','exec','-s','fullft-lora','-f',str(tmp)]).returncode:raise RuntimeError('mkdir failed')
   for local,remote in [(O/'samples.json','results/samples.json'),(R/'scripts/worker.py','worker.py')]:
-   if call(['colab','upload','-s','b9-102c',str(local),'/content/exp102c/'+remote]).returncode:raise RuntimeError('upload failed')
-  if call(['colab','exec','-s','b9-102c','-f',str(R/'scripts/bootstrap.py')]).returncode:raise RuntimeError('bootstrap failed')
+   if call(['colab','upload','-s','fullft-lora',str(local),'/content/fullft_lora/'+remote]).returncode:raise RuntimeError('upload failed')
+  if call(['colab','exec','-s','fullft-lora','-f',str(R/'scripts/bootstrap.py')]).returncode:raise RuntimeError('bootstrap failed')
  except BaseException:
-  call(['colab','stop','-s','b9-102c']);raise
+  call(['colab','stop','-s','fullft-lora']);raise
  break
 else:pass
 if not (O/'allocation.json').exists():

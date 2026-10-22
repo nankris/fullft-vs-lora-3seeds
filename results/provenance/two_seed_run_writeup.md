@@ -1,4 +1,4 @@
-# Full fine-tuning versus LoRA, with format controls
+# Two-seed run: full fine-tuning versus LoRA, with format controls
 
 **Verdict: INCONCLUSIVE.** The registered three-seed confirmation did not finish within the cumulative compute budget. All estimates below are **exploratory**, using the 2 complete paired seeds (11, 22); the third seed is excluded from pooled comparisons even if one of its arms finished. No confirmatory hypothesis is declared proven or disproven.
 
@@ -42,7 +42,7 @@ The registered primary parser counts numeric matches even when capped. Counting 
 
 The pilot used Qwen/Qwen3-0.6B: 1,024 emotion training examples, 192 emotion validation texts, 64 GSM8K and 100 ARC-Easy questions. Full-FT learning rates were 1e-5 and 5e-5; LoRA rates were 5e-5 and 2e-4. Target validation accuracy selected full FT at 1e-5 and LoRA at 2e-4. The selected pilot math gap was two answers out of 64, or 3.125 pp. A mapping committed before the pilot converted that gap to the confirmatory margin. The README and selected configuration were committed before fresh-model confirmation.
 
-Confirmation used Qwen/Qwen3-1.7B, a different model from the earlier Qwen3-4B experiments, and public HF dair-ai/emotion rather than AG News. Pilot and confirmatory samples are disjoint, including exact emotion-text deduplication. The 500 confirmatory GSM8K items also exclude #102/#102b. Training used 1,024 new examples, 128 optimizer updates, effective batch eight, response-only loss, 192-token training limit and Adafactor. Full FT stores trainable weights in FP32; LoRA r=16, alpha=32, dropout=0 targets all eligible linear layers with FP32 trainable adapters. Both use bf16 autocast and no quantization. Training left-truncates prompts to reserve answer tokens; evaluation does not truncate inputs.
+Confirmation used Qwen/Qwen3-1.7B, a different model from the earlier Qwen3-4B experiments, and public HF dair-ai/emotion rather than AG News. Pilot and confirmatory samples are disjoint, including exact emotion-text deduplication. The 500 confirmatory GSM8K items also exclude the items used in my two earlier experiments in this series. Training used 1,024 new examples, 128 optimizer updates, effective batch eight, response-only loss, 192-token training limit and Adafactor. Full FT stores trainable weights in FP32; LoRA r=16, alpha=32, dropout=0 targets all eligible linear layers with FP32 trainable adapters. Both use bf16 autocast and no quantization. Training left-truncates prompts to reserve answer tokens; evaluation does not truncate inputs.
 
 GSM8K uses greedy generation, thinking disabled, a 384-token cap and a numeric parser prioritizing boxed answers, explicit answer markers, then the last number. Exact rational values are compared. All generated responses and token counts are retained. ARC and emotion use restricted next-token label scores rather than free generation. Emotion uses the sampled natural class mix. The label-token audit is saved in results/label_token_audit.json.
 
@@ -71,6 +71,6 @@ Other limits: one narrow classification task, one confirmatory size and one adap
 
 Timing: estimated 210 minutes vs actual 501.1 minutes; NVIDIA L4; 5.813 CU (allocation-time estimate).
 
-Timing stages are in results/timing.json. Setup includes queue, recovery downtime, downloads and unobserved lost work; GPU run and evaluation stages use surviving logs. The session b9-102c was stopped at the safety boundary. No other experiment session was accessed or stopped.
+Timing stages are in results/timing.json. Setup includes queue, recovery downtime, downloads and unobserved lost work; GPU run and evaluation stages use surviving logs. The session fullft-lora was stopped at the safety boundary. No other experiment session was accessed or stopped.
 
 Reproduce: python scripts/validate.py; python scripts/analyze.py --descriptive-seeds 11 22; python scripts/finalize_incomplete.py. Raw JSONL/CSV, sample IDs, pinned revisions and logs are under results/; hardware and run excerpts are in figures/colab_run.txt. Source: [LoRA vs Full Fine-tuning: An Illusion of Equivalence](https://www.microsoft.com/en-us/research/publication/lora-vs-full-fine-tuning-an-illusion-of-equivalence/).

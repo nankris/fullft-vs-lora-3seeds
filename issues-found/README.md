@@ -1,16 +1,16 @@
 # Issues found
 
-Index regenerated 21 Oct 2026 22:13 IST. One file per issue. These flags come from the review of the **predecessor 102c**. 102d reran the same design with 3 complete seeds, so they apply to 102d except where marked resolved. Files from earlier passes are kept unchanged.
+Index regenerated 21 Oct 2026 22:13 IST. One file per issue. These flags come from a review of the **two-seed run**. The three-seed run reran the same design with 3 complete seeds, so they apply to it too, except where marked resolved.
 
-| file | exp | issue | status |
-|---|---|---|---|
-| [01-102c-incomplete.md](01-102c-incomplete.md) | 102c | INCOMPLETE | Resolved by 102d |
-| [02-102c-margin-derived-from-2-items-out-of-64-on-a-differe.md](02-102c-margin-derived-from-2-items-out-of-64-on-a-differe.md) | 102c | Margin derived from 2 items out of 64 on a different model | Open, documented |
-| [03-102c-joint-h1-h2-h3-rule-plus-500-item-2-3-seed-sample.md](03-102c-joint-h1-h2-h3-rule-plus-500-item-2-3-seed-sample.md) | 102c | Joint H1∧H2∧H3 rule plus 500-item / 2–3 seed sample | Open, documented |
-| [04-102c-scoring-confound.md](04-102c-scoring-confound.md) | 102c | Scoring confound | Open, documented |
-| [05-102c-contamination.md](05-102c-contamination.md) | 102c | Contamination | Open, documented |
-| [06-102c-arc-improves-after-emotion-training.md](06-102c-arc-improves-after-emotion-training.md) | 102c | ARC "improves" after emotion training | Open, documented |
-| [07-102c-lr-fairness.md](07-102c-lr-fairness.md) | 102c | LR fairness | Open, documented |
-| [08-102c-single-task-model-size-rank.md](08-102c-single-task-model-size-rank.md) | 102c | Single task, model size, rank | Open, documented |
-| [09-102c-numeric-last-number-fallback-can-accept-intermedia.md](09-102c-numeric-last-number-fallback-can-accept-intermedia.md) | 102c | Numeric last-number fallback can accept intermediate values | Open, documented |
-| [10-102c-unverifiable-102-102b-claims-used-as-motivation-in.md](10-102c-unverifiable-102-102b-claims-used-as-motivation-in.md) | 102c | Unverifiable #102/#102b claims used as motivation in blog | Open, documented |
+| file | issue | status |
+|---|---|---|
+| [01-incomplete.md](01-incomplete.md) | INCOMPLETE | Resolved by the three-seed run |
+| [02-margin-derived-from-2-items-out-of-64-on-a-differe.md](02-margin-derived-from-2-items-out-of-64-on-a-differe.md) | Margin derived from 2 items out of 64 on a different model | Open, documented |
+| [03-joint-h1-h2-h3-rule-plus-500-item-2-3-seed-sample.md](03-joint-h1-h2-h3-rule-plus-500-item-2-3-seed-sample.md) | Joint H1∧H2∧H3 rule plus 500-item / 2–3 seed sample | Open, documented |
+| [04-scoring-confound.md](04-scoring-confound.md) | Scoring confound | Open, documented |
+| [05-contamination.md](05-contamination.md) | Contamination | Open, documented |
+| [06-arc-improves-after-emotion-training.md](06-arc-improves-after-emotion-training.md) | ARC "improves" after emotion training | Open, documented |
+| [07-lr-fairness.md](07-lr-fairness.md) | LR fairness | Open, documented |
+| [08-single-task-model-size-rank.md](08-single-task-model-size-rank.md) | Single task, model size, rank | Open, documented |
+| [09-numeric-last-number-fallback-can-accept-intermedia.md](09-numeric-last-number-fallback-can-accept-intermedia.md) | Numeric last-number fallback can accept intermediate values | Open, documented |
+| [10-unverifiable-earlier-claims-used-as-motivation.md](10-unverifiable-earlier-claims-used-as-motivation.md) | Unverifiable claims from my two earlier experiments used as motivation in the blog post | Open, documented |

@@ -1,4 +1,4 @@
-"""Substack post generated from the complete registered summary only."""
+"""Blog post generated from the complete registered summary only."""
 import pathlib,json
 R=pathlib.Path(__file__).resolve().parents[1];s=json.loads((R/'results/summary.json').read_text());z=json.loads((R/'results/truncation_sensitivity.json').read_text());t=json.loads((R/'results/timing.json').read_text())
 h1,h2,h3=s['H1'],s['H2'],s['H3'];c=z['extra_full_loss']
@@ -16,7 +16,7 @@ I expected a large difference. My first result appeared to deliver one. Then I r
 
 ## The result that was too clean
 
-Experiment #102's headline was exactly: “Full fine-tuning cost 90.5 points of math; attention-only LoRA cost 0.5.” The Qwen3-4B baseline scored 90.5% on GSM8K, and the full fine-tuned model scored 0.0%. Attention LoRA scored 90.0%; all-linear LoRA scored 90.5%.
+The first experiment in this series reported, in its own words: “Full fine-tuning cost 90.5 points of math; attention-only LoRA cost 0.5.” The Qwen3-4B baseline scored 90.5% on GSM8K, and the full fine-tuned model scored 0.0%. Attention LoRA scored 90.0%; all-linear LoRA scored 90.5%.
 
 If you only saw that table, you could reasonably conclude that full fine-tuning had destroyed mathematical ability. I nearly wrote that story.
 
@@ -24,31 +24,31 @@ But all 200 full-FT math responses were single classification letters. Every que
 
 That was a severe behavior failure. Calling it erased knowledge would have gone further than the evidence. The benchmark's zero conflated answering in the wrong format with answering the math incorrectly.
 
-The follow-up #102b examined LoRA coverage and still couldn't reliably separate attention-only from all-linear adapters. Its reported coverage difference was “-0.69, 95% CI -1.49 to +0.16.” That made me more suspicious of turning one dramatic comparison into a general ranking.
+A follow-up examined LoRA adapter placement and still couldn't reliably separate attention-only from all-linear adapters. Its reported coverage difference was “-0.69, 95% CI -1.49 to +0.16.” That made me more suspicious of turning one dramatic comparison into a general ranking.
 
 ## The fix, and the unfinished run
 
-In #102c I moved to emotion classification and changed the training response to a sentence naming the emotion. I used a fresh model size and fresh evaluation items relative to the earlier runs. I also tracked empty answers, single letters, missing numbers and token-cap hits separately.
+In the next run, the two-seed run, I moved to emotion classification and changed the training response to a sentence naming the emotion. I used a fresh model size and fresh evaluation items relative to the earlier runs. I also tracked empty answers, single letters, missing numbers and token-cap hits separately.
 
 A small pilot selected each method's learning rate using target-task validation accuracy. Full FT used 1e-5; LoRA used 2e-4. A rule fixed before that pilot mapped its selected math gap to the confirmatory margin: 3.125 percentage points. The original 20-point expectation remained separately testable. It didn't quietly become the smaller prediction.
 
 The pilot also supplied a warning. Full FT at the higher candidate learning rate produced empty math answers on all 64 pilot questions. That recipe lost the target-validation selection and wasn't used for confirmation. Choosing it anyway would have manufactured a more dramatic forgetting result.
 
-But #102c ran out of its compute allowance before the third paired seed finished. Its two completed pairs reported “+1.50 [-2.00, +4.90] pp” of extra full-FT math loss. Counting capped answers as incorrect instead gave “-0.40 [-4.00, +3.00] pp.” Even the point estimate changed direction.
+But the two-seed run ran out of its compute allowance before the third paired seed finished. Its two completed pairs reported “+1.50 [-2.00, +4.90] pp” of extra full-FT math loss. Counting capped answers as incorrect instead gave “-0.40 [-4.00, +3.00] pp.” Even the point estimate changed direction.
 
-Those were exploratory results. A promising conditional interval couldn't substitute for the registered third seed. This experiment, #102d, finishes that exact plan.
+Those were exploratory results. A promising conditional interval couldn't substitute for the registered third seed. This experiment finishes that exact plan.
 
 ## What I tested
 
-The confirmatory model was Qwen/Qwen3-1.7B, pinned to the same checkpoint revision as #102c. Both methods trained on the same 1,024 public Hugging Face emotion texts for 128 optimizer updates. Full FT updated all 1.72 billion parameters. LoRA used rank-16 adapters on all linear layers, about 17.4 million trainable parameters.
+The confirmatory model was Qwen/Qwen3-1.7B, pinned to the same checkpoint revision as the two-seed run. Both methods trained on the same 1,024 public Hugging Face emotion texts for 128 optimizer updates. Full FT updated all 1.72 billion parameters. LoRA used rank-16 adapters on all linear layers, about 17.4 million trainable parameters.
 
 Both used Adafactor, an effective batch of eight, a 192-token training limit, FP32 trainable weights and bf16 autocast. Neither used quantization. These details were copied, along with the worker and parser, rather than reconstructed from memory.
 
-Each model faced the same 500 GSM8K math questions, 400 ARC-Easy questions and 600 emotion test texts. The three paired training seeds were 11, 22 and 33. I reused #102c's baseline and first two pairs, then trained both seed-33 arms on an NVIDIA L4. This completes an existing confirmation; it isn't a fresh independent replication of its first two seeds.
+Each model faced the same 500 GSM8K math questions, 400 ARC-Easy questions and 600 emotion test texts. The three paired training seeds were 11, 22 and 33. I reused the two-seed run's baseline and first two pairs, then trained both seed-33 arms on an NVIDIA L4. This completes an existing confirmation; it isn't a fresh independent replication of its first two seeds.
 
 A runtime loss interrupted the final seed's durable evaluation. I retained the completed full-FT arm and reconstructed LoRA with the unchanged recipe. All 128 training losses and the 120 archived math responses matched exactly. I regenerated the entire LoRA evaluation from the recovered model and backed up its exact adapter checkpoint. Both allocations count toward this experiment's compute.
 
-The confirmatory items were disjoint from the pilot, and the math questions excluded #102 and #102b. They remain the original #102c items. Choosing new questions after seeing those results would have changed the registered test.
+The confirmatory items were disjoint from the pilot, and the math questions excluded those used in my first two experiments. They remain the two-seed run's items. Choosing new questions after seeing those results would have changed the registered test.
 
 ![The unchanged protocol and completed third seed](figures/diagram.png)
 
@@ -88,7 +88,7 @@ The second surprise was how much the token cap mattered. If every capped respons
 
 That sensitivity is exploratory. It doesn't replace the original parser or registered verdict. It shows why a numeric match inside unfinished reasoning deserves attention. A last-number fallback can sometimes reward an intermediate quantity that happens to equal the gold answer.
 
-Nor can I claim that changing response format alone fixed #102. The model size, downstream task, rates and weight precision also changed. This series identified a flaw in the earlier interpretation, then tested a more careful operational claim. It didn't perform a one-variable causal diagnosis.
+Nor can I claim that changing response format alone fixed the first result. The model size, downstream task, rates and weight precision also changed. This series identified a flaw in the earlier interpretation, then tested a more careful operational claim. It didn't perform a one-variable causal diagnosis.
 
 ## What I would do in production
 
@@ -112,7 +112,7 @@ Timing: estimated 150 minutes versus actual {t['actual_minutes']:.1f} minutes; N
 
 My practical lesson is to inspect what the scorer rewarded before deciding what the model forgot.
 
-Code: <repo link placeholder>
+Code and data: [github.com/nankris/fullft-vs-lora-3seeds](https://github.com/nankris/fullft-vs-lora-3seeds)
 '''
 assert '\u2014' not in post
 (R/'blog.md').write_text(post)

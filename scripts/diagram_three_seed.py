@@ -9,8 +9,8 @@ def el(kind,id,x,y,w,h,text=None,color='#e7f5ff'):
 def box(id,x,y,w,h,text,color):
  el('rectangle',id,x,y,w,h,color=color);el('text',id+'t',x+18,y+18,w-36,h-36,text)
 el('text','title',30,20,1100,30,'Complete the missing seed, keep the original test')
-box('prior',30,95,320,155,'REUSE, unchanged\nQwen3-1.7B baseline\nPaired seeds 11 and 22\nRaw predictions from #102c','#e7f5ff')
-box('inputs',30,330,320,190,'FIXED #102c protocol\n1,024 emotion training texts\n500 math + 400 ARC items\n600 emotion test items\nSame parser and token cap','#fff3bf')
+box('prior',30,95,320,155,'REUSE, unchanged\nQwen3-1.7B baseline\nPaired seeds 11 and 22\nRaw predictions from\nthe two-seed run','#e7f5ff')
+box('inputs',30,330,320,190,'FIXED protocol from\nthe two-seed run\n1,024 emotion training texts\n500 math + 400 ARC items\n600 emotion test items\nSame parser and token cap','#fff3bf')
 box('full',440,95,285,140,'SEED 33: full FT\n128 updates, LR 1e-5\nFP32 trainable weights\nNVIDIA L4','#ffe3e3')
 box('lora',440,330,285,140,'SEED 33: LoRA\nRank 16, all-linear\n128 updates, LR 2e-4\nNVIDIA L4','#d3f9d8')
 box('analysis',830,165,355,240,'ALL 3 PAIRED SEEDS\n10,000 bootstrap draws\nH1: math gap > 3.125 pp\nH2: valid-format math gap\nH3: task gains within +/-3 pp\nSeparate: capped = incorrect','#f3d9fa')

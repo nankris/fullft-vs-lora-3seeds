@@ -1,5 +1,5 @@
 import pathlib,time,subprocess
-R=pathlib.Path('/content/exp102c')
+R=pathlib.Path('/content/fullft_lora')
 while True:
  p=subprocess.run(['python',str(R/'remote_poll.py')],capture_output=True,text=True)
  with open(R/'snapshot_daemon.log','a') as f:f.write(p.stdout+p.stderr)

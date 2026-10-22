@@ -1,5 +1,5 @@
 import pathlib,shutil
-R=pathlib.Path("/content/exp102c/checkpoints")
+R=pathlib.Path("/content/fullft_lora/checkpoints")
 items=[]
 for tag,parts in items:
  p=R/tag;p.mkdir(parents=True,exist_ok=True)

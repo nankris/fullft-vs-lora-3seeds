@@ -7,7 +7,7 @@ from transformers import AutoTokenizer,AutoModelForCausalLM,Adafactor,set_seed
 from peft import LoraConfig,get_peft_model
 from huggingface_hub import model_info
 P=argparse.ArgumentParser();P.add_argument('--phase',choices=['pilot','confirm'],required=True);args=P.parse_args()
-R=pathlib.Path('/content/exp102c');O=R/'results';O.mkdir(exist_ok=True)
+R=pathlib.Path('/content/fullft_lora');O=R/'results';O.mkdir(exist_ok=True)
 S=json.load(open(O/'samples.json'))[args.phase]
 MODEL='Qwen/Qwen3-'+('0.6B' if args.phase=='pilot' else '1.7B')
 meta=O/(args.phase+'_environment.json')

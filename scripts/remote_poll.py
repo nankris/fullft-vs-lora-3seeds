@@ -1,5 +1,5 @@
 import os,subprocess,time,json,pathlib
-R=pathlib.Path('/content/exp102c')
+R=pathlib.Path('/content/fullft_lora')
 if not (R/'results/recovery_environment.json').exists():
  import importlib.metadata,sys
  (R/'results/recovery_environment.json').write_text(json.dumps({'python':sys.version,'packages':{x:importlib.metadata.version(x) for x in ['torch','transformers','peft','datasets']},'observed_epoch':time.time()},indent=2))

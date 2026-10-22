@@ -5,7 +5,7 @@ assert len(list(O.glob('confirm_*_DONE.json')))==7,'All seven confirmatory evalu
 assert (O/'stop.txt').exists(),'Stop the named Colab session before finalizing'
 p=subprocess.run(['colab','sessions'],capture_output=True,text=True,check=True)
 (O/'sessions_final.txt').write_text(p.stdout+p.stderr)
-assert '[b9-102c]' not in p.stdout,'Named GPU session is still allocated; stop it first'
+assert '[fullft-lora]' not in p.stdout,'Named GPU session is still allocated; stop it first'
 p=subprocess.run(['colab','usage'],capture_output=True,text=True,check=True);(O/'usage_after_stop.txt').write_text(p.stdout+p.stderr)
 a=json.load(open(O/'compute_accounting.json'));assert a['allocated_CU_estimate']<6,a
 for script in ['validate.py','audit_samples.py','pilot_report.py']:
