@@ -1,0 +1,62 @@
+{
+  "base": {
+    "n": 8,
+    "by_branch": {
+      "boxed": 0,
+      "marker": 0,
+      "fallback": 8
+    },
+    "evidenced": 2,
+    "last_number_only": 6
+  },
+  "full": {
+    "n": 1,
+    "by_branch": {
+      "boxed": 0,
+      "marker": 0,
+      "fallback": 1
+    },
+    "evidenced": 1,
+    "last_number_only": 0
+  },
+  "lora": {
+    "n": 27,
+    "by_branch": {
+      "boxed": 2,
+      "marker": 1,
+      "fallback": 24
+    },
+    "evidenced": 13,
+    "last_number_only": 14
+  },
+  "adapted_evidenced_share": 0.5,
+  "rule_threshold": 0.75,
+  "rule_outcome": "E<75%",
+  "placebo_half_truncation": {
+    "n": 206,
+    "still_correct": 5,
+    "rate": 0.024271844660194174
+  },
+  "evidenced_only_gap": {
+    "estimate_pp": 1.0,
+    "ci95_pp": [
+      -2.1999999999999997,
+      4.133333333333333
+    ],
+    "full_pct": 74.0,
+    "lora_pct": 75.0
+  },
+  "last_number_only_credit_contribution": {
+    "estimate_pp": 0.9333333333333335,
+    "ci95_pp": [
+      0.33333333333333304,
+      1.733333333333333
+    ]
+  },
+  "original_gap_pp": 1.9333333333333333,
+  "capped_as_wrong_gap_pp": 0.2,
+  "draws": 10000,
+  "rng": 73219,
+  "elapsed_seconds": 0.5105885100056184,
+  "peak_rss_mb": 43.265625
+}

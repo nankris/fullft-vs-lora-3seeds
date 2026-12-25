@@ -5,7 +5,7 @@ Active assignments: 1
 Allocation CU estimate 0.0904
 name, memory.used [MiB], utilization.gpu [%]
 NVIDIA L4, 0 MiB, 0 %
-9814 python3 -u /content/exp102c/worker.py --phase confirm
+9814 python3 -u /content/fullft-vs-lora/worker.py --phase confirm
 9972 /bin/sh -c pgrep -af 'worker.py'
   "packages": {
     "torch": "2.11.0+cu130",
@@ -18,5 +18,5 @@ NVIDIA L4, 0 MiB, 0 %
 }
 DONE ['confirm_full_s22_DONE.json', 'confirm_full_s11_DONE.json', 'confirm_lora_s11_DONE.json', 'confirm_lora_s22_DONE.json', 'confirm_base_DONE.json']
 
-[colab] Downloaded '/content/exp102c/snapshot102d.tar.gz' to '/workspace/work/tig/102d-fullft-vs-lora-3seeds/results/snapshot102d.tar.gz'
+[colab] Downloaded '/content/fullft-vs-lora/snapshot102d.tar.gz' to 'results/snapshot102d.tar.gz'
 

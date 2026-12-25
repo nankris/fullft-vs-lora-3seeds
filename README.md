@@ -35,7 +35,7 @@ On resume the worker was healthy, but GNU tar had returned warning status 1 beca
 
 The first VM for this run terminated at 2026-10-19 19:53:29 UTC, as recorded by the session log. Full FT seed 33 was complete and retained; LoRA's durable snapshot contained complete training, ARC/emotion and 120/500 math responses, without an exported checkpoint. Archive all of that incomplete LoRA attempt, reconstruct LoRA seed 33 with the unchanged worker and regenerate its entire evaluation from one set of weights. Compare its saved training losses against the archived 128-step history. This avoids mixing predictions across reconstructed weights. The replacement's cumulative budget includes the first allocation and provisioning, excludes the unallocated gap, and keeps the same 6-CU hard cap. Neither seeds 11/22 nor the completed full-FT arm is rerun.
 
-Checkpoint protection: the replacement's exact final LoRA adapter/optimizer checkpoint was downloaded before evaluation finished (results/checkpoint_backup102d.json records its size and SHA-256). It is ignored by git to avoid committing model weights. All 128 reconstructed training losses match the archived attempt exactly; all active replacement evaluation rows are regenerated, regardless of that audit. The surviving full-FT seed-33 predictions remain from the first allocation.
+Checkpoint protection: the replacement's exact final LoRA adapter/optimizer checkpoint was downloaded before evaluation finished (the checkpoint backup record in results/ records its size and SHA-256). It is ignored by git to avoid committing model weights. All 128 reconstructed training losses match the archived attempt exactly; all active replacement evaluation rows are regenerated, regardless of that audit. The surviving full-FT seed-33 predictions remain from the first allocation.
 
 Reproduce the saved result locally with `bash scripts/finish_three_seed.sh`; it runs audits, the unchanged analysis and sensitivity, and publication generation. No GPU session is needed for these saved-data steps. Historical copied orchestration scripts are retained for provenance and must not be launched for this experiment.
 
@@ -44,3 +44,18 @@ Reproduce the saved result locally with `bash scripts/finish_three_seed.sh`; it 
 All three pairs complete. Overall INCONCLUSIVE; H1 +1.93 [-1.13, +5.00] pp (INCONCLUSIVE); H2 +4.16 [+1.30, +7.16] pp (INCONCLUSIVE); H3 -1.11 [-3.67, +1.22] pp (INCONCLUSIVE). Capped-as-wrong gap +0.20 [-3.07, +3.33] pp, exploratory. See writeup.md for the full report.
 
 Timing: estimated 150 minutes vs actual 178.2 minutes; NVIDIA L4; 2.238 CU (conservative allocation-time estimate).
+
+## Exploratory scoring follow-up
+
+[Scoring audit](scoring-audit/README.md) reproduces the saved math decisions,
+compares four extraction/completion policies and separates lost baseline
+successes from repaired failures. Accepting capped responses contributes
+1.73 points (95% paired bootstrap CI 0.80 to 2.80) to the observed 1.93-point
+LoRA advantage. These are new analyses of existing outputs, not new training
+runs or a replacement for the registered inconclusive result.
+
+[Seed robustness](seed-robustness/README.md) checks individual seeds and every
+leave-one-out pair. The cap-credit contribution is positive in all observed
+seeds, but the exact seed-level two-sided sign-flip p-value is 0.25. Conditional
+question-bootstrap intervals must not be interpreted as strong evidence about
+future training runs.

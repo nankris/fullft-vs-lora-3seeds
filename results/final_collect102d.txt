@@ -17,5 +17,5 @@ NVIDIA L4, 0 MiB, 0 %
 2026-10-19T21:47:37Z PHASE COMPLETE confirm
 DONE ['confirm_full_s22_DONE.json', 'confirm_full_s11_DONE.json', 'confirm_full_s33_DONE.json', 'confirm_lora_s33_DONE.json', 'confirm_lora_s11_DONE.json', 'confirm_lora_s22_DONE.json', 'confirm_base_DONE.json']
 
-[colab] Downloaded '/content/exp102c/snapshot102d.tar.gz' to '/workspace/work/tig/102d-fullft-vs-lora-3seeds/results/snapshot102d.tar.gz'
+[colab] Downloaded '/content/fullft-vs-lora/snapshot102d.tar.gz' to 'results/snapshot102d.tar.gz'
 

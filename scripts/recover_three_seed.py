@@ -25,5 +25,5 @@ with tarfile.open(O/'recovery_input102d.tar.gz','w:gz') as t:
  for p in O.glob('confirm_*'):t.add(p,arcname='results/'+p.name)
  for n in ['samples.json','allocation_102d.json']:t.add(O/n,arcname='results/'+n)
  for n in ['worker.py','snapshot_three_seed.py','record_env_three_seed.py']:t.add(R/'scripts'/n,arcname=n)
-print(call(['colab','upload','-s','fullft-lora-recovery',str(O/'recovery_input102d.tar.gz'),'/content/input102d.tar.gz']),flush=True)
+print(call(['colab','upload','-s','fullft-lora-recovery',str(O/'recovery_input102d.tar.gz'),'/content/input-fullft.tar.gz']),flush=True)
 print(call(['colab','exec','-s','fullft-lora-recovery','--timeout','30','-f',str(R/'scripts/launch_three_seed.py')],60),flush=True)

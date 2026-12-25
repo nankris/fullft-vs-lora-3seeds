@@ -14,3 +14,9 @@ Index regenerated 21 Oct 2026 22:13 IST. One file per issue. These flags come fr
 | [08-single-task-model-size-rank.md](08-single-task-model-size-rank.md) | Single task, model size, rank | Open, documented |
 | [09-numeric-last-number-fallback-can-accept-intermedia.md](09-numeric-last-number-fallback-can-accept-intermedia.md) | Numeric last-number fallback can accept intermediate values | Open, documented |
 | [10-unverifiable-earlier-claims-used-as-motivation.md](10-unverifiable-earlier-claims-used-as-motivation.md) | Unverifiable claims from my two earlier experiments used as motivation in the blog post | Open, documented |
+
+## Follow-up measurement audit
+
+- [Answer extraction and net loss](11-scoring-policy-and-net-loss.md): factorial scoring policies, raw affected outputs and baseline-defined transitions; the registered result remains unchanged.
+- [Three seeds limit scoring inference](12-three-seeds-limit-scoring-inference.md): conditional intervals versus exact seed-level sign flips; observed consistency does not establish population significance.
+- [Capped credit provenance](13-capped-credit-provenance.md): half of credited capped answers rest on a bare last-number match; wording narrowed after a no-mismatch number audit.
